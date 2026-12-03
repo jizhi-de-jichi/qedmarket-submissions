@@ -72,6 +72,8 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#1098](https://qedmarket.com/problems/1098) Erdős Problem 802 | [Standalone port](proofs/1098-Erdos802/) | [OpenAI and AItoBit; Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos802.erdos_802.lean) | — |
 | [#2027](https://qedmarket.com/problems/2027) The Balister–Győri–Schelp conjecture | [Standalone port](proofs/2027-BalisterGyoriSchelpApache/) | [Mira Leung · Apache-2.0](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/balister-gyori-schelp) | — |
 | [#790](https://qedmarket.com/problems/790) Written on the Wall II - Conjecture 84 | [Standalone port](proofs/790-Wowii84Palomar/) | [Yixing Zhang · Palomar](https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa) | — |
+| [#830](https://qedmarket.com/problems/830) Erdős Problem 944 | [Standalone port](proofs/830-Erdos944MiraApache/) | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-944) | — |
+| [#1562](https://qedmarket.com/problems/1562) Erdős Problem 156 | [Standalone port](proofs/1562-Erdos156MiraApache/) | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-156) | — |
 
 ## Locally verified ports awaiting reuse clearance
 

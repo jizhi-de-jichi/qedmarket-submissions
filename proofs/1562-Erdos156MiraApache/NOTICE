@@ -1,0 +1,12 @@
+Erdos156.erdos_156
+
+Original Lean proof by Mira Leung. See LICENSE for the Apache-2.0 terms.
+https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-156
+
+The proof formalizes the small maximal Sidon set construction of Howe, Huffman, Kohlmeyer and Kruer from Hexagon 2611.00767.
+
+The local challenge preserves the pinned Formal Conjectures attribution and
+Apache-2.0 source header. The catalogue attribution and terms are in LICENSES/.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos156.lean
+
+Build using Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.
