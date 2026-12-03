@@ -12,3 +12,17 @@ roots = ["RupertSuperballs.Proof"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
+
+[[lean_lib]]
+name = "JorgensPermanent"
+roots = ["JorgensPermanent.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "TetrahedraExponent"
+roots = ["TetrahedraExponent.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
