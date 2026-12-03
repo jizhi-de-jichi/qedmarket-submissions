@@ -5,10 +5,66 @@
 -- url     : https://prove2.me/submissions/ed6fbc9e-e43a-4dde-affa-cd9dc784a828
 
 -- SPDX-License-Identifier: Apache-2.0
--- Modified for the Qedmarket challenge by pinning its definitions, restoring the
--- challenge theorem name, and replacing selected tactic calls with explicit proofs.
+-- Modified for the Qedmarket challenge by reproducing its definitions, restoring the
+-- challenge theorem name, narrowing the Mathlib imports, and making selected
+-- proof steps explicit.
 
-import Prove2Me.Definitions.Def_QED_E011
+import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+import Mathlib.Analysis.MeanInequalitiesPow
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Topology.MetricSpace.ProperSpace.Real
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Analysis.LocallyConvex.Separation
+import Mathlib.Analysis.Normed.Operator.Banach
+import Mathlib.Analysis.MeanInequalities
+import Mathlib.Tactic.FinCases
+
+/-
+From Prove2Me, definition `QED_E011` by floration
+(https://prove2.me/definitions/4f476e5a-8528-424c-9c58-d3942f9bd430).
+Problem source: https://floration.github.io/QED/#QED-E011
+Apache-2.0 per Prove2Me's terms. The Mathlib imports were narrowed for Qedmarket.
+-/
+
+/-! QED-E011: Rupert superballs
+Informal statement: Let B_p = {x ∈ ℝ³ : |x₁|^p + |x₂|^p + |x₃|^p ≤ 1}. For every p ∈ (2, ∞) there
+are orthogonal projections π₁, π₂ of ℝ³ onto planes and a rigid motion ρ of the plane with
+ρ(π₁(B_p)) ⊂ int π₂(B_p), i.e. B_p has Rupert's property.
+Formalization notes: equivalently (moving the body instead of the plane) there are rigid motions
+ρ₁, ρ₂ of ℝ³ such that the shadow of ρ₁(B_p) on the xy-plane lies in the interior of the shadow
+of ρ₂(B_p). The shadow is the coordinate map x ↦ (x₀, x₁) ∈ ℝ × ℝ; only the topology of the
+target (product topology = Euclidean topology) is used, via `interior`. Rigid motions are
+`IsometryEquiv`s of `EuclideanSpace ℝ (Fin 3)` (affine by Mazur–Ulam); allowing reflections is
+harmless since B_p is invariant under coordinate reflections. The dual-norm reformulation of the
+board text is not used. p = 2 (the ball) fails, so the claim is not vacuous.
+-/
+namespace OpenProblems.QEDE011
+noncomputable section
+
+abbrev E3 := EuclideanSpace ℝ (Fin 3)
+
+/-- The superball `|x₁|^p + |x₂|^p + |x₃|^p ≤ 1`. -/
+def superball (p : ℝ) : Set E3 := {x | ∑ i : Fin 3, |x i| ^ p ≤ 1}
+
+/-- Orthogonal projection to the `xy`-plane. -/
+def shadow (x : E3) : ℝ × ℝ := (x 0, x 1)
+
+/-- Rupert's property: one copy can pass through a straight hole in another copy. -/
+def IsRupert (K : Set E3) : Prop :=
+  ∃ ρ₁ ρ₂ : E3 ≃ᵢ E3, shadow '' (ρ₁ '' K) ⊆ interior (shadow '' (ρ₂ '' K))
+
+def Claim : Prop := ∀ p : ℝ, 2 < p → IsRupert (superball p)
+
+end
+end OpenProblems.QEDE011
 
 namespace RupertSuperballs
 
@@ -576,16 +632,13 @@ end
 end RupertSuperballs
 
 namespace OpenProblems.QEDE011
-theorem _root_.OpenProblems.QEDE011.claim : Claim := by
-  intro p hp
-  obtain ⟨A,B,h⟩ := RupertSuperballs.projection_containment p hp
-  refine ⟨A.toIsometryEquiv,B.toIsometryEquiv,?_⟩
-  rw [Set.image_image,Set.image_image]
-  have project_eq (C : E3 ≃ₗᵢ[ℝ] E3) :
-      shadow ∘ C.toIsometryEquiv = fun x => (RupertSuperballs.project.comp C.toLinearIsometry.toContinuousLinearMap) x := by
-    funext x
-    rfl
-  change (shadow ∘ A.toIsometryEquiv) '' superball p ⊆ interior ((shadow ∘ B.toIsometryEquiv) '' superball p)
-  rw [project_eq A,project_eq B]
-  exact h
+
+theorem claim : Claim := fun p hp =>
+  match RupertSuperballs.projection_containment p hp with
+  | ⟨A, B, h⟩ =>
+    ⟨A.toIsometryEquiv, B.toIsometryEquiv,
+      Eq.mpr (congrArg₂ (fun s t : Set (ℝ × ℝ) => s ⊆ interior t)
+        (Set.image_image shadow A.toIsometryEquiv (superball p))
+        (Set.image_image shadow B.toIsometryEquiv (superball p))) h⟩
+
 end OpenProblems.QEDE011
