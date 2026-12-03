@@ -31,11 +31,15 @@ roots = ["TetrahedraExponent.Proof"]
 autoImplicit = false
 
 [[lean_lib]]
-name = "WindFireConfinement"
-roots = ["WindFireConfinement.Proof"]
+name = "Prove2Me"
+srcDir = "proofs/1924-WindFireConfinement"
+roots = ["Prove2Me"]
+globs = ["Prove2Me.Definitions.+"]
 
-[lean_lib.leanOptions]
-autoImplicit = false
+[[lean_lib]]
+name = "WindFireConfinement"
+srcDir = "proofs/1924-WindFireConfinement"
+roots = ["WindFireConfinement.Proof", "WindFireOriginalProof"]
 
 [[lean_lib]]
 name = "OAI"

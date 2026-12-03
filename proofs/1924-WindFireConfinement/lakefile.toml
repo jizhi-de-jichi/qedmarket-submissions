@@ -1,4 +1,5 @@
 name = "port_1924"
+defaultTargets = ["Proof"]
 
 [[require]]
 name = "mathlib"
@@ -12,4 +13,4 @@ globs = ["Prove2Me.Definitions.+"]
 
 [[lean_lib]]
 name = "Proof"
-roots = ["WindFireOriginalProof"]
+roots = ["WindFireOriginalProof", "WindFireConfinement.Proof"]

@@ -20,7 +20,9 @@
         "rewrite Prove2Me import paths to the challenge namespace",
         "rename solution to the challenge theorem",
         "append #print axioms"
-      ]
+      ],
+      "definition_source": "https://prove2.me/definitions/ac2312b4-5ecb-50ff-8069-664f1b89253f",
+      "definition_credit": "floration"
     }
   },
   "license": "Apache-2.0",

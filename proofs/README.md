@@ -18,7 +18,7 @@ Each directory is a separate project with its own pinned Lean and Mathlib versio
 | #1729 | [Rupert superballs](1729-RupertSuperballs/) | `RupertSuperballs.Proof` | Prove2Me |
 | #1857 | [Erdős 1002](1857-Erdos1002/) | `ErdosProblems.Erdos1002.QedmarketProof` | [Shouqiao Wang](1857-Erdos1002/PORT-NOTES.md) |
 | #1904 | [Kakeya](1904-Kakeya/) | `Kakeya.Proof` | [OpenAI](1904-Kakeya/README.md) |
-| #1924 | [Wind-driven fire confinement](1924-WindFireOriginal/) | `WindFireOriginalProof` | [Gonçalo Perdigão](1924-WindFireOriginal/provenance.json) |
+| #1924 | [Wind-driven fire confinement](1924-WindFireConfinement/) | `WindFireConfinement.Proof` | [Gonçalo Perdigão](https://prove2.me/submissions/4c9217a5-a781-444a-98be-edcd050236a0) |
 | #1989 | [Catalytic reaction–diffusion](1989-CatalyticReactionDiffusion/) | `CatalyticReactionDiffusionProof` | [shivm and FormallyCorrect](1989-CatalyticReactionDiffusion/provenance.json) |
 | #2013 | [Heat equation with a cosine reaction](2013-HeatCosine/) | `HeatCosineProof` | [FormallyCorrect](2013-HeatCosine/provenance.json) |
 | #2061 | [Brennan spectrum bound](2061-Brennan/) | `Brennan.Proof` | [OpenAI](2061-Brennan/Brennan/README.md) |
