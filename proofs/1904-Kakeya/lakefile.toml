@@ -1,0 +1,22 @@
+name = "kakeya_port"
+defaultTargets = ["Kakeya"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[lean_lib]]
+name = "OAI"
+roots = ["OAI.MeasureTheory.Kakeya.Main"]
+globs = ["OAI.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Kakeya"
+roots = ["Kakeya.Bridge", "Kakeya.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false

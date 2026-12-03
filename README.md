@@ -4,28 +4,28 @@ This index tracks Lean proof ports and individually reviewed leads. Problem numb
 
 ## Proofs in this repository
 
-The [build index](LocalPorts/README.md) lists the entry modules, pinned Lake environments, and upstream credits for the standalone projects. Each published port targets the corresponding challenge statement. The standalone ports passed the exact statement comparison and the Lean, Nanoda, and Eink0rn checks.
+Each proof project lives in its own folder under `proofs/`. The [build index](proofs/README.md) lists the entry modules, pinned Lake environments, and upstream credits. The repository root still supports the original Lake build commands for Jörgens, Kakeya, Rupert superballs, and the tetrahedral exponent.
 
 | Problem | Proof project | Upstream source |
 |---|---|---|
-| [#128](https://qedmarket.com/problems/128) Erdős 727, variant k₂ | [Standalone port](LocalPorts/128-Erdos727/) | Left to Solve |
-| [#255](https://qedmarket.com/problems/255) OEIS A079727, conjecture 1 | [Standalone port](LocalPorts/255-Oeis79727/) | Left to Solve |
-| [#529](https://qedmarket.com/problems/529) OEIS A079727, conjecture 4 | [Standalone port](LocalPorts/529-Oeis79727C4/) | Left to Solve |
-| [#663](https://qedmarket.com/problems/663) Erdős 536 | [Standalone port](LocalPorts/663-Erdos536/) | Shouqiao Wang |
-| [#900](https://qedmarket.com/problems/900) Erdős 1221(i) | [Standalone port](LocalPorts/900-Erdos1221/) | Left to Solve |
-| [#958](https://qedmarket.com/problems/958) Cookson Hills series | [Standalone port](LocalPorts/958-CooksonHills/) | OpenAI math |
-| [#1338](https://qedmarket.com/problems/1338) Jörgens theorem for the Hessian permanent | [Top-level project](JorgensPermanent/) | Prove2Me |
-| [#1361](https://qedmarket.com/problems/1361) Erdős 18(a) | [Standalone port](LocalPorts/1361-Erdos18a/) | Left to Solve |
-| [#1363](https://qedmarket.com/problems/1363) Erdős 18(c) | [Standalone port](LocalPorts/1363-Erdos18c/) | Left to Solve |
-| [#1541](https://qedmarket.com/problems/1541) Sudoku resolution bounds | [Standalone port](LocalPorts/1541-SudokuResolution/) | Prove2Me |
-| [#1545](https://qedmarket.com/problems/1545) Tetrahedral exponent | [Top-level project](TetrahedraExponent/) | Prove2Me |
-| [#1729](https://qedmarket.com/problems/1729) Rupert superballs | [Top-level project](RupertSuperballs/) | Prove2Me |
-| [#1857](https://qedmarket.com/problems/1857) Erdős 1002 | [Standalone port](LocalPorts/1857-Erdos1002/) | Shouqiao Wang |
-| [#1904](https://qedmarket.com/problems/1904) Kakeya | [Top-level project](Kakeya/) | OpenAI math |
-| [#1924](https://qedmarket.com/problems/1924) Wind-driven fire confinement | [Standalone port](LocalPorts/1924-WindFireOriginal/) | Prove2Me |
-| [#1989](https://qedmarket.com/problems/1989) Catalytic reaction–diffusion | [Standalone port](LocalPorts/1989-CatalyticReactionDiffusion/) | Prove2Me |
-| [#2013](https://qedmarket.com/problems/2013) Heat equation with a cosine reaction | [Standalone port](LocalPorts/2013-HeatCosine/) | Prove2Me |
-| [#2061](https://qedmarket.com/problems/2061) Brennan spectrum bound | [Standalone port](LocalPorts/2061-Brennan/) | OpenAI math |
+| [#128](https://qedmarket.com/problems/128) Erdős 727, variant k₂ | [Standalone port](proofs/128-Erdos727/) | Left to Solve |
+| [#255](https://qedmarket.com/problems/255) OEIS A079727, conjecture 1 | [Standalone port](proofs/255-Oeis79727/) | Left to Solve |
+| [#529](https://qedmarket.com/problems/529) OEIS A079727, conjecture 4 | [Standalone port](proofs/529-Oeis79727C4/) | Left to Solve |
+| [#663](https://qedmarket.com/problems/663) Erdős 536 | [Standalone port](proofs/663-Erdos536/) | Shouqiao Wang |
+| [#900](https://qedmarket.com/problems/900) Erdős 1221(i) | [Standalone port](proofs/900-Erdos1221/) | Left to Solve |
+| [#958](https://qedmarket.com/problems/958) Cookson Hills series | [Standalone port](proofs/958-CooksonHills/) | OpenAI math |
+| [#1338](https://qedmarket.com/problems/1338) Jörgens theorem for the Hessian permanent | [Standalone port](proofs/1338-JorgensPermanent/) | Prove2Me |
+| [#1361](https://qedmarket.com/problems/1361) Erdős 18(a) | [Standalone port](proofs/1361-Erdos18a/) | Left to Solve |
+| [#1363](https://qedmarket.com/problems/1363) Erdős 18(c) | [Standalone port](proofs/1363-Erdos18c/) | Left to Solve |
+| [#1541](https://qedmarket.com/problems/1541) Sudoku resolution bounds | [Standalone port](proofs/1541-SudokuResolution/) | Prove2Me |
+| [#1545](https://qedmarket.com/problems/1545) Tetrahedral exponent | [Standalone port](proofs/1545-TetrahedraExponent/) | Prove2Me |
+| [#1729](https://qedmarket.com/problems/1729) Rupert superballs | [Standalone port](proofs/1729-RupertSuperballs/) | Prove2Me |
+| [#1857](https://qedmarket.com/problems/1857) Erdős 1002 | [Standalone port](proofs/1857-Erdos1002/) | Shouqiao Wang |
+| [#1904](https://qedmarket.com/problems/1904) Kakeya | [Standalone port](proofs/1904-Kakeya/) | OpenAI math |
+| [#1924](https://qedmarket.com/problems/1924) Wind-driven fire confinement | [Standalone port](proofs/1924-WindFireOriginal/) | Prove2Me |
+| [#1989](https://qedmarket.com/problems/1989) Catalytic reaction–diffusion | [Standalone port](proofs/1989-CatalyticReactionDiffusion/) | Prove2Me |
+| [#2013](https://qedmarket.com/problems/2013) Heat equation with a cosine reaction | [Standalone port](proofs/2013-HeatCosine/) | Prove2Me |
+| [#2061](https://qedmarket.com/problems/2061) Brennan spectrum bound | [Standalone port](proofs/2061-Brennan/) | OpenAI math |
 
 ## Locally verified ports awaiting reuse clearance
 
@@ -46,7 +46,8 @@ These ports matched the exact statement or its negation and passed the kernel ch
 
 | Problem | Status |
 |---|---|
-| [#814](https://qedmarket.com/problems/814), [#901](https://qedmarket.com/problems/901) Erdős 1221(ii) and (iii) | Both exact statements matched and all three kernel checks passed. The proofs build on the Apache-2.0 [part (i) port](LocalPorts/900-Erdos1221/). |
+| [#814](https://qedmarket.com/problems/814), [#901](https://qedmarket.com/problems/901) Erdős 1221(ii) and (iii) | Both exact statements matched and all three kernel checks passed. The proofs build on the Apache-2.0 [part (i) port](proofs/900-Erdos1221/). |
+| [#1261](https://qedmarket.com/problems/1261), [#1858](https://qedmarket.com/problems/1858) Erdős 1132(i) and (ii) | Both exact statements matched and all three kernel checks passed. [CC BY 4.0 proof archive](https://zenodo.org/records/22646508) |
 
 ## Ports and proof checks in progress
 
@@ -54,7 +55,6 @@ These ports matched the exact statement or its negation and passed the kernel ch
 |---|---|
 | [#749](https://qedmarket.com/problems/749) Erdős 81 | Exact match, Lean and Nanoda passed. Eink0rn replay in progress. [Left to Solve PR](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6654) |
 | [#938](https://qedmarket.com/problems/938) Green 24 | Source port and Lean build in progress. |
-| [#1858](https://qedmarket.com/problems/1858) Erdős 1132(ii) | Lean build passed with the permitted axioms. Exact comparison and replays are pending. [CC BY 4.0 proof archive](https://zenodo.org/records/22646508) |
 | [#1160](https://qedmarket.com/problems/1160) Erdős 1062(ii) | Exact match, Lean and Nanoda passed. Eink0rn replay and source reuse audit are open. |
 | [#1255](https://qedmarket.com/problems/1255) Erdős 1057 | Port segmented into build checkpoints. Final theorem replay remains pending. |
 | [#1727](https://qedmarket.com/problems/1727) Hodge certificate, four plus two | Exact match, Lean and Nanoda passed. Eink0rn replay awaits a lower-memory run. [Sextics source](https://github.com/hodge-computer/sextics) |

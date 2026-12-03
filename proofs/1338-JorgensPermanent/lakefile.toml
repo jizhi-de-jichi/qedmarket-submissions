@@ -1,0 +1,14 @@
+name = "jorgens_permanent"
+defaultTargets = ["JorgensPermanent"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[lean_lib]]
+name = "JorgensPermanent"
+roots = ["JorgensPermanent.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
