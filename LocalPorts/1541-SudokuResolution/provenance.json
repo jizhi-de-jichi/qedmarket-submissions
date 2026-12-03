@@ -1,0 +1,40 @@
+{
+  "lean": "v4.34.0-rc2",
+  "mathlib_revision": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "proofs": {
+    "1541": {
+      "theorem": "OpenProblems.QEDE223.claim",
+      "market_url": "https://qedmarket.com/problems/1541",
+      "challenge_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/Prove2Me/Theorems/Thm_OpenProblems_QEDE223_claim.lean",
+      "challenge_revision": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+      "official_verifier_revision": "6f60ca218096d4a81829a114c3c40c4be49e0ef3",
+      "proof_file": "SudokuResolutionProof.lean",
+      "proof_source": "https://prove2.me/submissions/13f86e33-e6a0-41ba-9548-cdd16ce5d33b",
+      "proof_credit": "Gonçalo Perdigão",
+      "port_edits": [
+        "rewrite Prove2Me import paths to the challenge namespace",
+        "rename solution to the challenge theorem",
+        "append #print axioms"
+      ],
+      "support_sources": [
+        {
+          "definition": "QuantumMaxCutFiniteNumericRuntime",
+          "url": "https://prove2.me/definitions/8a3136d4-3978-4c75-b6ca-bef3ec12c595",
+          "openai_math_revision": "4eaee87548250b2682affda7d05d947c05554bae"
+        },
+        {
+          "definition": "QuantumMaxCutEnergyEstimationModel",
+          "url": "https://prove2.me/definitions/9667c96f-5c01-484f-b845-cd688f3836f9"
+        }
+      ]
+    }
+  },
+  "license": "Apache-2.0",
+  "license_terms": "https://prove2.me/terms",
+  "openai_source_license": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/LICENSE"
+}

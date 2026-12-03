@@ -1,0 +1,15 @@
+name = "port_1924"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[lean_lib]]
+name = "Prove2Me"
+roots = ["Prove2Me"]
+globs = ["Prove2Me.Definitions.+"]
+
+[[lean_lib]]
+name = "Proof"
+roots = ["WindFireOriginalProof"]

@@ -1,0 +1,45 @@
+{
+  "lean": "v4.34.0-rc2",
+  "mathlib_revision": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "proofs": {
+    "1989": {
+      "theorem": "CatalyticRD.positive_equilibrium_global_attractor",
+      "market_url": "https://qedmarket.com/problems/1989",
+      "challenge_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/Prove2Me/Theorems/Thm_CatalyticRD_positive_equilibrium_global_attractor.lean",
+      "challenge_revision": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+      "official_verifier_revision": "6f60ca218096d4a81829a114c3c40c4be49e0ef3",
+      "proof_file": "CatalyticReactionDiffusionProof.lean",
+      "proof_source": "https://prove2.me/submissions/c17de694-89d8-438c-9e64-b93445c1aede",
+      "proof_credit": "shivm",
+      "port_edits": [
+        "rewrite Prove2Me import paths to the challenge namespace",
+        "rename solution to the challenge theorem",
+        "append #print axioms"
+      ],
+      "support_sources": [
+        {
+          "theorem": "CatalyticRD.crd2_integral_laplacian_neumann",
+          "proof_source": "https://prove2.me/submissions/a802d25a-0d3a-4ff0-bc0f-27e51b2665e9",
+          "proof_credit": "FormallyCorrect"
+        },
+        {
+          "theorem": "CatalyticRD.crd2_solution_pos",
+          "proof_source": "https://prove2.me/submissions/e821e96b-1355-4372-94a3-2d1aa53bb556",
+          "proof_credit": "FormallyCorrect"
+        },
+        {
+          "theorem": "CatalyticRD.crd2_omega_limit_equilibria",
+          "proof_source": "https://prove2.me/submissions/603ae134-897d-4a7b-8594-f89ab1e87b22",
+          "proof_credit": "FormallyCorrect"
+        }
+      ]
+    }
+  },
+  "license": "Apache-2.0",
+  "license_terms": "https://prove2.me/terms"
+}

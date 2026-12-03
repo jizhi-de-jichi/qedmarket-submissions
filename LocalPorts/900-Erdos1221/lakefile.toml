@@ -1,0 +1,14 @@
+name = "erdos1221_source"
+defaultTargets = ["ErdosProblems"]
+
+[leanOptions]
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+
+[[lean_lib]]
+name = "ErdosProblems"
+roots = ["ErdosProblems.Erdos1221.QedmarketProof"]

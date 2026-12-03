@@ -1,0 +1,28 @@
+{
+  "lean": "v4.34.0-rc2",
+  "mathlib_revision": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "proofs": {
+    "1924": {
+      "theorem": "OpenProblems.QEDE075.claim",
+      "market_url": "https://qedmarket.com/problems/1924",
+      "challenge_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/Prove2Me/Theorems/Thm_OpenProblems_QEDE075_claim.lean",
+      "challenge_revision": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+      "official_verifier_revision": "6f60ca218096d4a81829a114c3c40c4be49e0ef3",
+      "proof_file": "WindFireOriginalProof.lean",
+      "proof_source": "https://prove2.me/submissions/4c9217a5-a781-444a-98be-edcd050236a0",
+      "proof_credit": "Gonçalo Perdigão",
+      "port_edits": [
+        "rewrite Prove2Me import paths to the challenge namespace",
+        "rename solution to the challenge theorem",
+        "append #print axioms"
+      ]
+    }
+  },
+  "license": "Apache-2.0",
+  "license_terms": "https://prove2.me/terms"
+}
