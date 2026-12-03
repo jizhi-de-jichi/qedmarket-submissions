@@ -74,6 +74,7 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#790](https://qedmarket.com/problems/790) Written on the Wall II - Conjecture 84 | [Standalone port](proofs/790-Wowii84Palomar/) | [Yixing Zhang · Palomar](https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa) | — |
 | [#830](https://qedmarket.com/problems/830) Erdős Problem 944 | [Standalone port](proofs/830-Erdos944MiraApache/) | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-944) | — |
 | [#1562](https://qedmarket.com/problems/1562) Erdős Problem 156 | [Standalone port](proofs/1562-Erdos156MiraApache/) | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-156) | — |
+| [#1774](https://qedmarket.com/problems/1774) Erdős Problem 173 | [Standalone port](proofs/1774-Erdos173Plasma/) | [Plasma AI (Jacob Parish) · Apache-2.0 Palomar proof](https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000008-v1.json) | — |
 
 ## Locally verified ports awaiting reuse clearance
 

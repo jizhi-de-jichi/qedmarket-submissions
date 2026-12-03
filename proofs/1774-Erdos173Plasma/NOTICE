@@ -1,0 +1,14 @@
+Erdos173.erdos_173
+
+Original Lean proof by Plasma AI, with Jacob Parish as registry author. See LICENSE for the Apache-2.0 terms.
+https://github.com/plasma-ai/erdos-173/tree/4a368a652753fab53272f7a747755876f04bc2cc
+
+The proof treats arbitrary two-colorings and the catalogue’s at-most-one missed triangle statement. The OAI directory adapts OpenAI math source from commit adc7f1241b42e322a6451854ab7e4b4c146bf78a and retains its separate Apache-2.0 license and source notice.
+
+The local challenge preserves the pinned Formal Conjectures attribution and
+Apache-2.0 source header. The catalogue attribution and terms are in LICENSES/.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos173.lean
+
+Build using Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.
+
+Local Lean and Mathlib compatibility changes are detailed in PORTING.md.

@@ -66,3 +66,4 @@ Each directory is a separate project with its own pinned Lean and Mathlib versio
 | #790 | [Written on the Wall II - Conjecture 84](790-Wowii84Palomar/) | `Solution` | [Yixing Zhang · Palomar](https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa) |
 | #830 | [Erdős Problem 944](830-Erdos944MiraApache/) | `Solution` | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-944) |
 | #1562 | [Erdős Problem 156](1562-Erdos156MiraApache/) | `Solution` | [Mira Leung · Apache-2.0 affirmative proof](https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-156) |
+| #1774 | [Erdős Problem 173](1774-Erdos173Plasma/) | `Solution` | [Plasma AI (Jacob Parish) · Apache-2.0 Palomar proof](https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000008-v1.json) |
