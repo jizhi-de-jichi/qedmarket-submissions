@@ -1,0 +1,13 @@
+name = "qedmarket_proof"
+defaultTargets = ["Proof"]
+
+[[require]]
+name = "open_problems"
+git = "https://github.com/theproofnetwork/open-problems"
+rev = "860a535dad62fcdaca841e3b8f33547f078b70ea"
+
+[[lean_lib]]
+name = "Proof"
+
+[lean_lib.leanOptions]
+autoImplicit = false
