@@ -26,3 +26,10 @@ roots = ["TetrahedraExponent.Proof"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
+
+[[lean_lib]]
+name = "WindFireConfinement"
+roots = ["WindFireConfinement.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
