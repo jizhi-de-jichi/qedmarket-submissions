@@ -6,26 +6,28 @@ This index tracks Lean proof ports and individually reviewed leads. Problem numb
 
 Each proof project lives in its own folder under `proofs/`. The [build index](proofs/README.md) lists the entry modules, pinned Lake environments, and upstream credits. The repository root still supports the original Lake build commands for Jörgens, Kakeya, Rupert superballs, the tetrahedral exponent, and WindFire.
 
-| Problem | Proof project | Upstream source |
-|---|---|---|
-| [#128](https://qedmarket.com/problems/128) Erdős 727, variant k₂ | [Standalone port](proofs/128-Erdos727/) | [Left to Solve reduction](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7051) |
-| [#255](https://qedmarket.com/problems/255) OEIS A079727, conjecture 1 | [Standalone port](proofs/255-Oeis79727/) | [Left to Solve proof](https://github.com/lefttosolve2/open-math-agents/pull/7091) |
-| [#529](https://qedmarket.com/problems/529) OEIS A079727, conjecture 4 | [Standalone port](proofs/529-Oeis79727C4/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6929) |
-| [#663](https://qedmarket.com/problems/663) Erdős 536 | [Standalone port](proofs/663-Erdos536/) | [Shouqiao Wang](https://github.com/ShouqiaoW/erdos/tree/b43def81f902a087cc0f27cd8a270986a84aa0f5/536/lean) |
-| [#900](https://qedmarket.com/problems/900) Erdős 1221(i) | [Standalone port](proofs/900-Erdos1221/) | [Left to Solve proof](https://github.com/lefttosolve2/open-math-agents/pull/39166) |
-| [#958](https://qedmarket.com/problems/958) Cookson Hills series | [Standalone port](proofs/958-CooksonHills/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/NumberTheory/PiExponent) |
-| [#1338](https://qedmarket.com/problems/1338) Jörgens theorem for the Hessian permanent | [Standalone port](proofs/1338-JorgensPermanent/) | [Prove2Me proof](https://prove2.me/submissions/7a616ccc-be55-459b-ab3b-33cd373dcf0b) |
-| [#1361](https://qedmarket.com/problems/1361) Erdős 18(a) | [Standalone port](proofs/1361-Erdos18a/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/1135) |
-| [#1363](https://qedmarket.com/problems/1363) Erdős 18(c) | [Standalone port](proofs/1363-Erdos18c/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/1331) |
-| [#1541](https://qedmarket.com/problems/1541) Sudoku resolution bounds | [Standalone port](proofs/1541-SudokuResolution/) | [Prove2Me proof](https://prove2.me/submissions/13f86e33-e6a0-41ba-9548-cdd16ce5d33b) |
-| [#1545](https://qedmarket.com/problems/1545) Tetrahedral exponent | [Standalone port](proofs/1545-TetrahedraExponent/) | [Prove2Me proof](https://prove2.me/submissions/48c09e17-b4e8-4b56-90b6-6f9393815089) |
-| [#1729](https://qedmarket.com/problems/1729) Rupert superballs | [Standalone port](proofs/1729-RupertSuperballs/) | [Prove2Me proof](https://prove2.me/submissions/ed6fbc9e-e43a-4dde-affa-cd9dc784a828) |
-| [#1857](https://qedmarket.com/problems/1857) Erdős 1002 | [Standalone port](proofs/1857-Erdos1002/) | [Shouqiao Wang](https://github.com/ShouqiaoW/erdos/tree/b43def81f902a087cc0f27cd8a270986a84aa0f5/1002/lean) |
-| [#1904](https://qedmarket.com/problems/1904) Kakeya | [Standalone port](proofs/1904-Kakeya/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/MeasureTheory/Kakeya) |
-| [#1924](https://qedmarket.com/problems/1924) Wind-driven fire confinement | [Standalone port](proofs/1924-WindFireConfinement/) | [Prove2Me proof](https://prove2.me/submissions/4c9217a5-a781-444a-98be-edcd050236a0) |
-| [#1989](https://qedmarket.com/problems/1989) Catalytic reaction–diffusion | [Standalone port](proofs/1989-CatalyticReactionDiffusion/) | [Prove2Me proof](https://prove2.me/submissions/c17de694-89d8-438c-9e64-b93445c1aede) |
-| [#2013](https://qedmarket.com/problems/2013) Heat equation with a cosine reaction | [Standalone port](proofs/2013-HeatCosine/) | [Prove2Me proof](https://prove2.me/submissions/3dd368be-9ac5-4896-b009-e127d5a8cec1) |
-| [#2061](https://qedmarket.com/problems/2061) Brennan spectrum bound | [Standalone port](proofs/2061-Brennan/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/IntegralMeans) |
+Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a proof is currently queued.
+
+| Problem | Proof project | Upstream source | Qedmarket |
+|---|---|---|---|
+| [#128](https://qedmarket.com/problems/128) Erdős 727, variant k₂ | [Standalone port](proofs/128-Erdos727/) | [Left to Solve reduction](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7051) | — |
+| [#255](https://qedmarket.com/problems/255) OEIS A079727, conjecture 1 | [Standalone port](proofs/255-Oeis79727/) | [Left to Solve proof](https://github.com/lefttosolve2/open-math-agents/pull/7091) | — |
+| [#529](https://qedmarket.com/problems/529) OEIS A079727, conjecture 4 | [Standalone port](proofs/529-Oeis79727C4/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6929) | Accepted |
+| [#663](https://qedmarket.com/problems/663) Erdős 536 | [Standalone port](proofs/663-Erdos536/) | [Shouqiao Wang](https://github.com/ShouqiaoW/erdos/tree/b43def81f902a087cc0f27cd8a270986a84aa0f5/536/lean) | — |
+| [#900](https://qedmarket.com/problems/900) Erdős 1221(i) | [Standalone port](proofs/900-Erdos1221/) | [Left to Solve proof](https://github.com/lefttosolve2/open-math-agents/pull/39166) | — |
+| [#958](https://qedmarket.com/problems/958) Cookson Hills series | [Standalone port](proofs/958-CooksonHills/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/NumberTheory/PiExponent) | — |
+| [#1338](https://qedmarket.com/problems/1338) Jörgens theorem for the Hessian permanent | [Standalone port](proofs/1338-JorgensPermanent/) | [Prove2Me proof](https://prove2.me/submissions/7a616ccc-be55-459b-ab3b-33cd373dcf0b) | Accepted |
+| [#1361](https://qedmarket.com/problems/1361) Erdős 18(a) | [Standalone port](proofs/1361-Erdos18a/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/1135) | — |
+| [#1363](https://qedmarket.com/problems/1363) Erdős 18(c) | [Standalone port](proofs/1363-Erdos18c/) | [Left to Solve proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/1331) | — |
+| [#1541](https://qedmarket.com/problems/1541) Sudoku resolution bounds | [Standalone port](proofs/1541-SudokuResolution/) | [Prove2Me proof](https://prove2.me/submissions/13f86e33-e6a0-41ba-9548-cdd16ce5d33b) | Accepted |
+| [#1545](https://qedmarket.com/problems/1545) Tetrahedral exponent | [Standalone port](proofs/1545-TetrahedraExponent/) | [Prove2Me proof](https://prove2.me/submissions/48c09e17-b4e8-4b56-90b6-6f9393815089) | Accepted |
+| [#1729](https://qedmarket.com/problems/1729) Rupert superballs | [Standalone port](proofs/1729-RupertSuperballs/) | [Prove2Me proof](https://prove2.me/submissions/ed6fbc9e-e43a-4dde-affa-cd9dc784a828) | Accepted |
+| [#1857](https://qedmarket.com/problems/1857) Erdős 1002 | [Standalone port](proofs/1857-Erdos1002/) | [Shouqiao Wang](https://github.com/ShouqiaoW/erdos/tree/b43def81f902a087cc0f27cd8a270986a84aa0f5/1002/lean) | Accepted |
+| [#1904](https://qedmarket.com/problems/1904) Kakeya | [Standalone port](proofs/1904-Kakeya/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/MeasureTheory/Kakeya) | Submitted · queued |
+| [#1924](https://qedmarket.com/problems/1924) Wind-driven fire confinement | [Standalone port](proofs/1924-WindFireConfinement/) | [Prove2Me proof](https://prove2.me/submissions/4c9217a5-a781-444a-98be-edcd050236a0) | Accepted |
+| [#1989](https://qedmarket.com/problems/1989) Catalytic reaction–diffusion | [Standalone port](proofs/1989-CatalyticReactionDiffusion/) | [Prove2Me proof](https://prove2.me/submissions/c17de694-89d8-438c-9e64-b93445c1aede) | Accepted |
+| [#2013](https://qedmarket.com/problems/2013) Heat equation with a cosine reaction | [Standalone port](proofs/2013-HeatCosine/) | [Prove2Me proof](https://prove2.me/submissions/3dd368be-9ac5-4896-b009-e127d5a8cec1) | Accepted |
+| [#2061](https://qedmarket.com/problems/2061) Brennan spectrum bound | [Standalone port](proofs/2061-Brennan/) | [OpenAI math](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Analysis/IntegralMeans) | Accepted |
 
 ## Locally verified ports awaiting reuse clearance
 
@@ -36,26 +38,26 @@ These ports matched the exact statement or its negation and passed the kernel ch
 | [#229](https://qedmarket.com/problems/229), [#588](https://qedmarket.com/problems/588) OEIS A190969, conjectures 1 and 2 | Proofs | [Epoch AI proof artifact reused in the Left to Solve ports](https://github.com/epoch-research/LeanOpenProblems-results/blob/cbb7cb657f24157d9ebb7640ec50bd35bad78ad8/runs/oeis-open-lite-gpt6astra-37ly1phzfwj2ech4/oeis_a190969_conjecture_0/Submission/Spec.lean) |
 | [#813](https://qedmarket.com/problems/813) Erdős 12(iii) | Proof | [Authors’ repository and notice](https://github.com/JENW1N/erdos12-proof/blob/f959d3865c3a604cfdc2a925a29a1b66f2ad6477/NOTICE.md) |
 | [#830](https://qedmarket.com/problems/830) Erdős 944, [#986](https://qedmarket.com/problems/986) Erdős 272 | Proofs | [Kohlmeyer and Kruer formalizations](https://github.com/JENW1N/complete-math-solutions/blob/caa0b07847cc94a071215de82036be4b5805ee0c/accepted/PROVENANCE.json) |
-| [#1362](https://qedmarket.com/problems/1362) Erdős 18(b), [#1490](https://qedmarket.com/problems/1490) Green 15 | Proofs | [Kohlmeyer and Kruer formalizations](https://github.com/JENW1N/complete-math-solutions/tree/caa0b07847cc94a071215de82036be4b5805ee0c/proofs) |
-| [#1386](https://qedmarket.com/problems/1386) Erdős 790 | Proof | [Korsky’s result, formalized by Kohlmeyer and Kruer](https://github.com/JENW1N/erdos790-lean/tree/ca7ef62267bb255b709fb4b67caa7d8db4d9f248) |
+| [#1362](https://qedmarket.com/problems/1362) Erdős 18(b) | Proof | [Kohlmeyer and Kruer formalizations](https://github.com/JENW1N/complete-math-solutions/tree/caa0b07847cc94a071215de82036be4b5805ee0c/proofs) |
 | [#1562](https://qedmarket.com/problems/1562) Erdős 156 | Proof | [Authors’ repository and notice](https://github.com/JENW1N/erdos-156-proof/blob/6fb06cf00cc128ec2336d135eba3cf5a883765bf/lean/NOTICE) |
 | [#1786](https://qedmarket.com/problems/1786) Erdős 653 | Proof | [gus, Conjectures.io](https://conjectures.io/results/257ce6dd-e3e5-4169-9d7e-2811092977ca/solution) |
+| [#1255](https://qedmarket.com/problems/1255) Erdős 1057 | Proof | Conjectures.io source. The upstream notice preserves third-party terms and leaves reuse rights for the original proof unconfirmed. |
 
 ## Other locally verified ports
 
 | Problem | Status |
 |---|---|
+| [#749](https://qedmarket.com/problems/749) Erdős 81 | The exact statement matched and all three kernel checks passed. [Left to Solve PR](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6654) |
 | [#814](https://qedmarket.com/problems/814), [#901](https://qedmarket.com/problems/901) Erdős 1221(ii) and (iii) | Both exact statements matched and all three kernel checks passed. The proofs build on the Apache-2.0 [part (i) port](proofs/900-Erdos1221/). |
+| [#1386](https://qedmarket.com/problems/1386) Erdős 790, [#1490](https://qedmarket.com/problems/1490) Green 15 | Independent Apache-2.0 alternatives passed exact comparison and all three kernel checks. [Erdős 790 source](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/erdos-790) · [Green 15 source](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/green-15) |
 | [#1261](https://qedmarket.com/problems/1261), [#1858](https://qedmarket.com/problems/1858) Erdős 1132(i) and (ii) | Both exact statements matched and all three kernel checks passed. [CC BY 4.0 proof archive](https://zenodo.org/records/22646508) |
 
 ## Ports and proof checks in progress
 
 | Problem | Status |
 |---|---|
-| [#749](https://qedmarket.com/problems/749) Erdős 81 | Exact match, Lean and Nanoda passed. Eink0rn replay in progress. [Left to Solve PR](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6654) |
 | [#938](https://qedmarket.com/problems/938) Green 24 | Source port and Lean build in progress. |
 | [#1160](https://qedmarket.com/problems/1160) Erdős 1062(ii) | Exact match, Lean and Nanoda passed. Eink0rn replay and source reuse audit are open. |
-| [#1255](https://qedmarket.com/problems/1255) Erdős 1057 | Port segmented into build checkpoints. Final theorem replay remains pending. |
 | [#1727](https://qedmarket.com/problems/1727) Hodge certificate, four plus two | Exact match, Lean and Nanoda passed. Eink0rn replay awaits a lower-memory run. [Sextics source](https://github.com/hodge-computer/sextics) |
 
 ## Refutations
@@ -70,7 +72,7 @@ A refutation establishes that a statement is false, for example by finding a cou
 
 ### Reported by Left to Solve
 
-These 46 reports from the 2026-12-03 listing still need independent comparison and verification against the Qedmarket targets.
+These reports still need independent comparison and verification against the Qedmarket targets. The 2026-12-03 listing supplied 46 entries. A later source check adds #1719, whose current Lean file declares a refutation.
 
 <details>
 <summary>Show reported refutations</summary>
@@ -116,6 +118,7 @@ These 46 reports from the 2026-12-03 listing still need independent comparison a
 | [#1653](https://qedmarket.com/problems/1653) The first Atiyah--Sutcliffe conjecture | `AtiyahSutcliffe.conjecture_one` |
 | [#1662](https://qedmarket.com/problems/1662) Erdős Problem 174 (variant leader_russell_walters) | `Erdos174.erdos_174.variants.leader_russell_walters` |
 | [#1699](https://qedmarket.com/problems/1699) Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime (conjecture_1) | `OeisA234360.conjecture_1` |
+| [#1719](https://qedmarket.com/problems/1719) Wichmann’s sparse ruler conjecture | `SparseRuler.wichmann_conjecture` |
 | [#1775](https://qedmarket.com/problems/1775) Erdős Problem 174 (variant graham) | `Erdos174.erdos_174.variants.graham` |
 | [#1801](https://qedmarket.com/problems/1801) Erdős Problem 790 (iii) | `Erdos790.erdos_790.parts.iii` |
 | [#1816](https://qedmarket.com/problems/1816) Mathoverflow 235893 | `Mathoverflow235893.mathoverflow_235893` |
