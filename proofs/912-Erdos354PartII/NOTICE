@@ -1,0 +1,12 @@
+Erdos354.erdos_354.parts.ii
+
+Original Lean proof by Kenta Kitamura. See LICENSE for the Apache-2.0 terms.
+https://github.com/KitaKen1/erdos-354-part-ii/tree/5536b1874d734cfaac522a379722b8cd828dd343
+
+The original proof chooses the square root of the golden ratio. The local port uses the pinned definitions and removes the retired answer notation.
+
+The local challenge preserves the pinned Formal Conjectures attribution and
+Apache-2.0 source header. The catalogue attribution and terms are in LICENSES/.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos354.lean
+
+Build using Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.

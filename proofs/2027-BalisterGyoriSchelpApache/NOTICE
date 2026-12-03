@@ -1,0 +1,23 @@
+Balister–Győri–Schelp conjecture
+
+Copyright 2026 Mira Leung and The Formal Conjectures Authors for the Lean
+formalization. The software, including the theorem statement in
+BalisterGyoriSchelpProof.lean, is Apache-2.0. See LICENSE.
+
+Pinned proof project:
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/balister-gyori-schelp
+Formal Conjectures proof record:
+https://github.com/google-deepmind/formal-conjectures/pull/8874
+
+Paul N. Balister, Ervin Győri and Richard H. Schelp posed the conjecture
+in “Coloring vertices and edges of a graph by nonempty subsets of a set”.
+https://doi.org/10.1016/j.ejc.2010.11.008
+
+The proof modules in this archive have the same bytes as the modules used
+for the exact statement comparison and the independent local replays.
+The comparison used the catalogue challenge at this pinned revision:
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/Arxiv/arXiv_2607_08630/BalisterGyoriSchelp.lean
+
+The arXiv paper cited by the catalogue is a distinct source with its own
+distribution terms. This archive consists of the Apache-licensed Lean project.
+https://arxiv.org/abs/2607.08630

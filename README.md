@@ -67,6 +67,10 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#1883](https://qedmarket.com/problems/1883) Lennon–Pittel conjecture on random stable matchings | [Standalone port](proofs/1883-LennonPittel/) | [Bo Cowgill · Palomar v3](https://data.palomar-registry.org/entries/PALOMAR-2026-11-07-000001-v3.json) | — |
 | [#2085](https://qedmarket.com/problems/2085) Hadwiger–Nelson: the plane needs at least 4 colours | [Standalone port](proofs/2085-PlaneNotThreeColorable/) | [Independent Moser-spindle formalization](https://doi.org/10.1017/S0008439500025753) | — |
 | [#2089](https://qedmarket.com/problems/2089) 2^n is not an irrationality sequence (Kovač–Tao 2024), formalized | [Standalone port](proofs/2089-Erdos264i/) | [Left to Solve; Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos264.erdos_264.parts.i.lean) | — |
+| [#839](https://qedmarket.com/problems/839) Ben Green's Open Problem 93 | [Standalone port](proofs/839-Green93/) | [Constantin Kogler 0BSD; Left to Solve Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Green93.green_93.lean) | — |
+| [#912](https://qedmarket.com/problems/912) Erdős Problem 354 | [Standalone port](proofs/912-Erdos354PartII/) | [Kenta Kitamura · Apache-2.0](https://github.com/KitaKen1/erdos-354-part-ii/tree/5536b1874d734cfaac522a379722b8cd828dd343) | — |
+| [#1098](https://qedmarket.com/problems/1098) Erdős Problem 802 | [Standalone port](proofs/1098-Erdos802/) | [OpenAI and AItoBit; Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos802.erdos_802.lean) | — |
+| [#2027](https://qedmarket.com/problems/2027) The Balister–Győri–Schelp conjecture | [Standalone port](proofs/2027-BalisterGyoriSchelpApache/) | [Mira Leung · Apache-2.0](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/balister-gyori-schelp) | — |
 
 ## Locally verified ports awaiting reuse clearance
 
