@@ -33,3 +33,19 @@ roots = ["WindFireConfinement.Proof"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "Kakeya"
+roots = ["OAI.MeasureTheory.Kakeya.Main"]
+globs = ["OAI.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Kakeya"
+roots = ["Kakeya.Bridge", "Kakeya.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
