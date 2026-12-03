@@ -71,6 +71,7 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#912](https://qedmarket.com/problems/912) Erdős Problem 354 | [Standalone port](proofs/912-Erdos354PartII/) | [Kenta Kitamura · Apache-2.0](https://github.com/KitaKen1/erdos-354-part-ii/tree/5536b1874d734cfaac522a379722b8cd828dd343) | — |
 | [#1098](https://qedmarket.com/problems/1098) Erdős Problem 802 | [Standalone port](proofs/1098-Erdos802/) | [OpenAI and AItoBit; Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos802.erdos_802.lean) | — |
 | [#2027](https://qedmarket.com/problems/2027) The Balister–Győri–Schelp conjecture | [Standalone port](proofs/2027-BalisterGyoriSchelpApache/) | [Mira Leung · Apache-2.0](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/balister-gyori-schelp) | — |
+| [#790](https://qedmarket.com/problems/790) Written on the Wall II - Conjecture 84 | [Standalone port](proofs/790-Wowii84Palomar/) | [Yixing Zhang · Palomar](https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa) | — |
 
 ## Locally verified ports awaiting reuse clearance
 

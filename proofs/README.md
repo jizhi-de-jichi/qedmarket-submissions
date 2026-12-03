@@ -63,3 +63,4 @@ Each directory is a separate project with its own pinned Lean and Mathlib versio
 | #912 | [Erdős Problem 354](912-Erdos354PartII/) | `ExactSolution` | [Kenta Kitamura · Apache-2.0](https://github.com/KitaKen1/erdos-354-part-ii/tree/5536b1874d734cfaac522a379722b8cd828dd343) |
 | #1098 | [Erdős Problem 802](1098-Erdos802/) | `Erdos802.Proof` | [OpenAI and AItoBit; Apache-2.0](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos802.erdos_802.lean) |
 | #2027 | [The Balister–Győri–Schelp conjecture](2027-BalisterGyoriSchelpApache/) | `BalisterGyoriSchelpProof` | [Mira Leung · Apache-2.0](https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/balister-gyori-schelp) |
+| #790 | [Written on the Wall II - Conjecture 84](790-Wowii84Palomar/) | `Solution` | [Yixing Zhang · Palomar](https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa) |

@@ -1,0 +1,12 @@
+WrittenOnTheWallII.GraphConjecture84.conjecture84
+
+Original Lean proof by Yixing Zhang. See LICENSE for the Apache-2.0 terms.
+https://github.com/ProblemHunter/wowii84-lean/tree/722b098bafb5371c1e7c7f23b3f7f9d8a7fb22aa
+
+The Palomar proof formalizes J. J. Gebendorfer’s induced-tree argument. The local package includes the original standalone definition source and its attribution.
+
+The local challenge preserves the pinned Formal Conjectures attribution and
+Apache-2.0 source header. The catalogue attribution and terms are in LICENSES/.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/WrittenOnTheWallII/GraphConjecture84.lean
+
+Build using Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.
