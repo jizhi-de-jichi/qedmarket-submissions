@@ -1,0 +1,107 @@
+# Qedmarket market review
+
+Live snapshot checked 2026-12-03T18:17:53.754618+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+
+- [Verified live deadlines](verified-live-markets.csv)
+- [Verified targets and possible solved leads](possible-solved-live-markets.csv)
+- [All live deadlines with an evidence or exclusion mark](marked-live-markets.csv)
+- [Full market inventory](all-markets.csv)
+
+| Strongest evidence | Problems | Deadlines |
+|---|---:|---:|
+| verified local | 80 | 160 |
+| exact local checks pending | 2 | 4 |
+| formal source candidate | 50 | 95 |
+| reported candidate | 38 | 77 |
+| literature or formalization gap | 11 | 22 |
+| incomplete or mismatch | 73 | 147 |
+| no evidence found | 1728 | 3459 |
+
+The upstream Formal Conjectures sweep located 1,561 of 1,593 mapped declarations in the pinned research checkout. The report also joins Left to Solve, Prove2Me, Palomar, Conjectures.io and the local verification index.
+
+Start with the exact locally verified rows. A refutation proves the negation of the target statement. The verifier’s supported resolution path needs a separate check. Upstream files and listings still need exact Lean comparison. The mismatch label tracks differences in theorem statements, assumptions, or proof scope. The no-evidence label means this sweep found no match in the sources it checked.
+
+## Locally verified targets with open deadlines
+
+| Problem | Direction | Deadlines |
+|---|---|---:|
+| [#126](https://qedmarket.com/problems/126) Erdős Problem 700 (ii) | proof | 2 |
+| [#128](https://qedmarket.com/problems/128) Erdős Problem 727 (variant k_2) | proof | 2 |
+| [#132](https://qedmarket.com/problems/132) Conjecture 1.35(c) | proof | 2 |
+| [#208](https://qedmarket.com/problems/208) Erdős Problem 338 (variant bounded_by_order) | proof | 2 |
+| [#229](https://qedmarket.com/problems/229) Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$ (conjecture_1) | proof | 2 |
+| [#250](https://qedmarket.com/problems/250) Tripling until the seed's digits reappear | proof | 2 |
+| [#255](https://qedmarket.com/problems/255) $a(n) = \sum_{k=0}^n \binom{2k}{k}^3$ (conjecture1) | proof | 2 |
+| [#312](https://qedmarket.com/problems/312) Erdős Problem 338 (variant basis_after_finite_removal) | proof | 2 |
+| [#332](https://qedmarket.com/problems/332) Expansion of $\sum_{n \ge 0} \frac{(3n)!}{n!^3} \frac{x^{2n}}{(1-x)^{3n+1}}$ (conjecture_2) | proof | 2 |
+| [#344](https://qedmarket.com/problems/344) Least $m > 0$ coprime to $n$ such that $mn \mid C(m+n)$ | proof | 2 |
+| [#504](https://qedmarket.com/problems/504) Erdős Problem 1199 | proof | 2 |
+| [#516](https://qedmarket.com/problems/516) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture3) | proof | 2 |
+| [#518](https://qedmarket.com/problems/518) Difference of digit sums in base 3 and base 2 | proof | 2 |
+| [#588](https://qedmarket.com/problems/588) Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$ (conjecture_2) | proof | 2 |
+| [#589](https://qedmarket.com/problems/589) Expansion of $\sum_{n \ge 0} \frac{(3n)!}{n!^3} \frac{x^{2n}}{(1-x)^{3n+1}}$ (conjecture_1) | proof | 2 |
+| [#619](https://qedmarket.com/problems/619) Denominators of coefficients in Stirling's expansion for $\log(\Gamma(z))$ | proof | 2 |
+| [#663](https://qedmarket.com/problems/663) Erdős Problem 536 | proof | 2 |
+| [#708](https://qedmarket.com/problems/708) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem12_no_solution_d3) | proof | 2 |
+| [#709](https://qedmarket.com/problems/709) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem16_no_solution_d3) | proof | 2 |
+| [#734](https://qedmarket.com/problems/734) Erdős Problem 252 (variant k_ge_five) | proof | 2 |
+| [#749](https://qedmarket.com/problems/749) Erdős Problem 81 | proof | 2 |
+| [#781](https://qedmarket.com/problems/781) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d6) | proof | 2 |
+| [#790](https://qedmarket.com/problems/790) Written on the Wall II - Conjecture 84 | proof | 2 |
+| [#810](https://qedmarket.com/problems/810) Erdős Problem 111 | proof | 2 |
+| [#813](https://qedmarket.com/problems/813) Erdős Problem 12 | proof | 2 |
+| [#814](https://qedmarket.com/problems/814) Erdős Problem 1221 (ii) | proof | 2 |
+| [#830](https://qedmarket.com/problems/830) Erdős Problem 944 | proof | 2 |
+| [#856](https://qedmarket.com/problems/856) Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture (c6a_lower_bound_improved) | proof | 2 |
+| [#860](https://qedmarket.com/problems/860) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d7) | proof | 2 |
+| [#896](https://qedmarket.com/problems/896) Erdős Problem 1068 | refutation | 2 |
+| [#900](https://qedmarket.com/problems/900) Erdős Problem 1221 (i) | proof | 2 |
+| [#901](https://qedmarket.com/problems/901) Erdős Problem 1221 (iii) | proof | 2 |
+| [#904](https://qedmarket.com/problems/904) Erdős Problem 161 | proof | 2 |
+| [#953](https://qedmarket.com/problems/953) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d3) | proof | 2 |
+| [#958](https://qedmarket.com/problems/958) Convergence of the Flint Hills and Cookson Hills series | proof | 2 |
+| [#986](https://qedmarket.com/problems/986) Erdős Problem 272 (variant szabo_strong) | proof | 2 |
+| [#1025](https://qedmarket.com/problems/1025) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d3_real) | proof | 2 |
+| [#1026](https://qedmarket.com/problems/1026) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem_no_solution_ge6_ge3_real) | proof | 2 |
+| [#1093](https://qedmarket.com/problems/1093) Erdős Problem 70 (variant omega_times_two_four) | proof | 2 |
+| [#1118](https://qedmarket.com/problems/1118) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture2) | proof | 2 |
+| [#1136](https://qedmarket.com/problems/1136) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem14_no_solution_d3) | proof | 2 |
+| [#1158](https://qedmarket.com/problems/1158) Erdős Problem 1032 (variant five) | proof | 2 |
+| [#1163](https://qedmarket.com/problems/1163) Erdős Problem 1101 (ii) | proof | 2 |
+| [#1213](https://qedmarket.com/problems/1213) Expansion of $\sum_{n \ge 0} \frac{(3n)!}{n!^3} \frac{x^{2n}}{(1-x)^{3n+1}}$ (conjecture_3) | proof | 2 |
+| [#1255](https://qedmarket.com/problems/1255) Erdős Problem 1057 | proof | 2 |
+| [#1261](https://qedmarket.com/problems/1261) Erdős Problem 1132 (i) | proof | 2 |
+| [#1271](https://qedmarket.com/problems/1271) Erdős Problem 338 (variant same_order_after_finite_removal) | proof | 2 |
+| [#1277](https://qedmarket.com/problems/1277) Erdős Problem 597 | refutation | 2 |
+| [#1281](https://qedmarket.com/problems/1281) Erdős Problem 675 (ii) | proof | 2 |
+| [#1285](https://qedmarket.com/problems/1285) Erdős Problem 820 (variant two_pow_upper) | proof | 2 |
+| [#1294](https://qedmarket.com/problems/1294) Ben Green's Open Problem 88 | proof | 2 |
+| [#1314](https://qedmarket.com/problems/1314) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d5) | proof | 2 |
+| [#1315](https://qedmarket.com/problems/1315) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem_no_solution_ge6_ge3) | proof | 2 |
+| [#1361](https://qedmarket.com/problems/1361) Erdős Problem 18 (erdos_18a) | proof | 2 |
+| [#1362](https://qedmarket.com/problems/1362) Erdős Problem 18 (erdos_18b) | proof | 2 |
+| [#1363](https://qedmarket.com/problems/1363) Erdős Problem 18 (erdos_18c) | proof | 2 |
+| [#1386](https://qedmarket.com/problems/1386) Erdős Problem 790 (variant near_linear) | proof | 2 |
+| [#1397](https://qedmarket.com/problems/1397) Ben Green's Open Problem 41 (variant double_exponential_bound) | proof | 2 |
+| [#1419](https://qedmarket.com/problems/1419) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem8_no_solution_d3_real) | proof | 2 |
+| [#1464](https://qedmarket.com/problems/1464) Erdős Problem 326 | proof | 2 |
+| [#1490](https://qedmarket.com/problems/1490) Green's Open Problem 15 | proof | 2 |
+| [#1520](https://qedmarket.com/problems/1520) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d4) | proof | 2 |
+| [#1558](https://qedmarket.com/problems/1558) Erdős Problem 1183 | proof | 2 |
+| [#1562](https://qedmarket.com/problems/1562) Erdős Problem 156 | proof | 2 |
+| [#1568](https://qedmarket.com/problems/1568) Erdős Problem 252 | proof | 2 |
+| [#1589](https://qedmarket.com/problems/1589) Erdős Problem 852 (i) | proof | 2 |
+| [#1601](https://qedmarket.com/problems/1601) Ben Green's Open Problem 84 (variant ultraflat_mod) | proof | 2 |
+| [#1624](https://qedmarket.com/problems/1624) Refactorable Numbers (zelinsky_refactorable_progression_conjecture) | proof | 2 |
+| [#1674](https://qedmarket.com/problems/1674) Erdős Problem 75 | proof | 2 |
+| [#1703](https://qedmarket.com/problems/1703) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem8_no_solution_d3) | proof | 2 |
+| [#1775](https://qedmarket.com/problems/1775) Erdős Problem 174 (variant graham) | refutation | 2 |
+| [#1786](https://qedmarket.com/problems/1786) Erdős Problem 653 | proof | 2 |
+| [#1787](https://qedmarket.com/problems/1787) Erdős Problem 654 | proof | 2 |
+| [#1788](https://qedmarket.com/problems/1788) Erdős Problem 654 (variant general_position) | proof | 2 |
+| [#1812](https://qedmarket.com/problems/1812) Ben Green's Open Problem 55 | proof | 2 |
+| [#1858](https://qedmarket.com/problems/1858) Erdős Problem 1132 (ii) | proof | 2 |
+| [#1904](https://qedmarket.com/problems/1904) Kakeya problem | proof | 3 |
+| [#2027](https://qedmarket.com/problems/2027) The Balister–Győri–Schelp conjecture | proof | 2 |
+| [#2085](https://qedmarket.com/problems/2085) Hadwiger–Nelson: the plane needs at least 4 colours | proof | 2 |
+| [#2089](https://qedmarket.com/problems/2089) 2^n is not an irrationality sequence (Kovač–Tao 2024), formalized | proof | 1 |

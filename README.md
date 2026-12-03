@@ -2,6 +2,8 @@
 
 This index tracks Lean proof ports and individually reviewed leads. Problem numbers link to the public Qedmarket statements. The status describes the mathematical proof and its Lean port. Last updated 2026-12-03.
 
+The [market review](market-review/README.md) lists the evidence by deadline and links to the verified and candidate CSVs.
+
 ## Proofs in this repository
 
 Each proof project lives in its own folder under `proofs/`. The [build index](proofs/README.md) lists the entry modules, pinned Lake environments, and upstream credits. The repository root still supports the original Lake build commands for Jörgens, Kakeya, Rupert superballs, the tetrahedral exponent, and WindFire.
