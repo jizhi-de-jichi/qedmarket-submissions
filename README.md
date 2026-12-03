@@ -36,7 +36,6 @@ These ports matched the exact statement or its negation and passed the kernel ch
 | [#229](https://qedmarket.com/problems/229), [#588](https://qedmarket.com/problems/588) OEIS A190969, conjectures 1 and 2 | Proofs | [Epoch AI proof artifact reused in the Left to Solve ports](https://github.com/epoch-research/LeanOpenProblems-results/blob/cbb7cb657f24157d9ebb7640ec50bd35bad78ad8/runs/oeis-open-lite-gpt6astra-37ly1phzfwj2ech4/oeis_a190969_conjecture_0/Submission/Spec.lean) |
 | [#813](https://qedmarket.com/problems/813) Erdős 12(iii) | Proof | [Authors’ repository and notice](https://github.com/JENW1N/erdos12-proof/blob/f959d3865c3a604cfdc2a925a29a1b66f2ad6477/NOTICE.md) |
 | [#830](https://qedmarket.com/problems/830) Erdős 944, [#986](https://qedmarket.com/problems/986) Erdős 272 | Proofs | [Kohlmeyer and Kruer formalizations](https://github.com/JENW1N/complete-math-solutions/blob/caa0b07847cc94a071215de82036be4b5805ee0c/accepted/PROVENANCE.json) |
-| [#896](https://qedmarket.com/problems/896) Erdős 1068 | Refutation | [Authors’ repository and notice](https://github.com/Ghuffy1/erdos1068-jsp-submission/blob/77b2ad088652305b96ae794a0fa29dbecad05fdf/THIRD_PARTY_NOTICES.md) |
 | [#1362](https://qedmarket.com/problems/1362) Erdős 18(b), [#1490](https://qedmarket.com/problems/1490) Green 15 | Proofs | [Kohlmeyer and Kruer formalizations](https://github.com/JENW1N/complete-math-solutions/tree/caa0b07847cc94a071215de82036be4b5805ee0c/proofs) |
 | [#1386](https://qedmarket.com/problems/1386) Erdős 790 | Proof | [Korsky’s result, formalized by Kohlmeyer and Kruer](https://github.com/JENW1N/erdos790-lean/tree/ca7ef62267bb255b709fb4b67caa7d8db4d9f248) |
 | [#1562](https://qedmarket.com/problems/1562) Erdős 156 | Proof | [Authors’ repository and notice](https://github.com/JENW1N/erdos-156-proof/blob/6fb06cf00cc128ec2336d135eba3cf5a883765bf/lean/NOTICE) |
@@ -59,13 +58,89 @@ These ports matched the exact statement or its negation and passed the kernel ch
 | [#1255](https://qedmarket.com/problems/1255) Erdős 1057 | Port segmented into build checkpoints. Final theorem replay remains pending. |
 | [#1727](https://qedmarket.com/problems/1727) Hodge certificate, four plus two | Exact match, Lean and Nanoda passed. Eink0rn replay awaits a lower-memory run. [Sextics source](https://github.com/hodge-computer/sextics) |
 
+## Refutations
+
+A refutation establishes that a statement is false, for example by finding a counterexample. Here it applies to the specific Lean statement for each problem number.
+
+### Verified locally
+
+| Problem | Formal target | Status |
+|---|---|---|
+| [#896](https://qedmarket.com/problems/896) Erdős 1068 | `Erdos1068.erdos_1068` | The negation matched the exact target and passed the Lean, Nanoda, and Eink0rn checks. Reuse rights are unconfirmed. |
+
+### Reported by Left to Solve
+
+These 46 reports from the 2026-12-03 listing still need independent comparison and verification against the Qedmarket targets.
+
+<details>
+<summary>Show reported refutations</summary>
+
+| Problem | Formal target |
+|---|---|
+| [#123](https://qedmarket.com/problems/123) Erdős Problem 676 | `Erdos676.erdos_676` |
+| [#139](https://qedmarket.com/problems/139) Number of ways to express $n$ as sum of square, pentagonal, and hexagonal numbers (conjecture5) | `OeisA160324.conjecture5` |
+| [#261](https://qedmarket.com/problems/261) Conjectures around homogeneous topological spaces (monolithicSpace_exists_nhds_generated_countable) | `Homogeneous.monolithicSpace_exists_nhds_generated_countable` |
+| [#443](https://qedmarket.com/problems/443) Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime (conjecture_4) | `OeisA234360.conjecture_4` |
+| [#471](https://qedmarket.com/problems/471) Köthe conjecture | `Koethe.KotheConjecture` |
+| [#472](https://qedmarket.com/problems/472) Köthe conjecture (variant le_KotherRadical) | `Koethe.KotherConjecture.variants.le_KotherRadical` |
+| [#524](https://qedmarket.com/problems/524) Refining Lagrange's four-square theorem with $(5x^2 + 7y^2 + 9z^2)yz$ a square (conjecture_3) | `OeisA261876.conjecture_3` |
+| [#556](https://qedmarket.com/problems/556) Erdős Problem 1111 | `Erdos1111.erdos_1111` |
+| [#564](https://qedmarket.com/problems/564) Erdős Problem 282 (variant graham) | `Erdos282.erdos_282.variants.graham` |
+| [#652](https://qedmarket.com/problems/652) Erdős Problem 1075 | `Erdos1075.erdos_1075` |
+| [#719](https://qedmarket.com/problems/719) The Petersen colouring conjecture (Jaeger 1988) | `PetersenColoringConjecture.petersen_coloring_conjecture` |
+| [#741](https://qedmarket.com/problems/741) Erdős Problem 488 | `Erdos488.erdos_488` |
+| [#789](https://qedmarket.com/problems/789) Written on the Wall II - Conjecture 72 | `WrittenOnTheWallII.GraphConjecture72.conjecture72` |
+| [#826](https://qedmarket.com/problems/826) Erdős Problem 786 (i) | `Erdos786.erdos_786.parts.i` |
+| [#834](https://qedmarket.com/problems/834) Green's Open Problem 39 (variant_101) | `Green39.green_39.variant_101` |
+| [#895](https://qedmarket.com/problems/895) Erdős Problem 1032 | `Erdos1032.erdos_1032` |
+| [#897](https://qedmarket.com/problems/897) Erdős Problem 1145 | `Erdos1145.erdos_1145` |
+| [#930](https://qedmarket.com/problems/930) Erdős Problem 70 (variant omega_one) | `Erdos70.erdos_70.variants.omega_one` |
+| [#931](https://qedmarket.com/problems/931) Erdős Problem 786 (ii) | `Erdos786.erdos_786.parts.ii` |
+| [#1000](https://qedmarket.com/problems/1000) Erdős Problem 917 (variant three_dvd) | `Erdos917.erdos_917.variants.three_dvd` |
+| [#1012](https://qedmarket.com/problems/1012) Numbers $n$ such that the perfect deficiency of $n$ is $\le 10$. | `OeisA108864.conjecture` |
+| [#1081](https://qedmarket.com/problems/1081) Erdős Problem 32 (variant log_bound) | `Erdos32.erdos_32.variants.log_bound` |
+| [#1164](https://qedmarket.com/problems/1164) Erdős Problem 143 (ii) | `Erdos143.erdos_143.parts.ii` |
+| [#1182](https://qedmarket.com/problems/1182) Erdős Problem 624 | `Erdos624.erdos_624` |
+| [#1277](https://qedmarket.com/problems/1277) Erdős Problem 597 | `Erdos597.erdos_597` |
+| [#1296](https://qedmarket.com/problems/1296) Numbers $n$ such that $\phi(n) = \phi(n + \phi(n))$ | `OeisA108569.conjecture` |
+| [#1322](https://qedmarket.com/problems/1322) Köthe conjecture (variant two_by_two_matrix) | `Koethe.KotherConjecture.variants.two_by_two_matrix` |
+| [#1323](https://qedmarket.com/problems/1323) Köthe conjecture (variant matrixOver_KotherRadical) | `Koethe.KotherConjecture.variants.matrixOver_KotherRadical` |
+| [#1373](https://qedmarket.com/problems/1373) Erdős Problem 510 | `Erdos510.erdos_510` |
+| [#1375](https://qedmarket.com/problems/1375) Erdős Problem 566 | `Erdos566.erdos_566` |
+| [#1428](https://qedmarket.com/problems/1428) Mean value problem | `MeanValueProblem.mean_value_problem` |
+| [#1461](https://qedmarket.com/problems/1461) Erdős Problem 269 (variant rational) | `Erdos269.erdos_269.variants.rational` |
+| [#1505](https://qedmarket.com/problems/1505) Triangular matchstick numbers in the class of prime numbers | `OeisA105720.conjecture` |
+| [#1507](https://qedmarket.com/problems/1507) Difference between first odd semiprime $> 2^n$ and $2^n$ (conjecture2) | `OeisA114137.conjecture2` |
+| [#1529](https://qedmarket.com/problems/1529) Köthe conjecture (variant general_matrix) | `Koethe.KotherConjecture.variants.general_matrix` |
+| [#1579](https://qedmarket.com/problems/1579) Erdős Problem 573 | `Erdos573.erdos_573` |
+| [#1653](https://qedmarket.com/problems/1653) The first Atiyah--Sutcliffe conjecture | `AtiyahSutcliffe.conjecture_one` |
+| [#1662](https://qedmarket.com/problems/1662) Erdős Problem 174 (variant leader_russell_walters) | `Erdos174.erdos_174.variants.leader_russell_walters` |
+| [#1699](https://qedmarket.com/problems/1699) Number of integers $0 < k < n$ such that $(k + 1)^{\phi(n - k)} + k$ is prime (conjecture_1) | `OeisA234360.conjecture_1` |
+| [#1775](https://qedmarket.com/problems/1775) Erdős Problem 174 (variant graham) | `Erdos174.erdos_174.variants.graham` |
+| [#1801](https://qedmarket.com/problems/1801) Erdős Problem 790 (iii) | `Erdos790.erdos_790.parts.iii` |
+| [#1816](https://qedmarket.com/problems/1816) Mathoverflow 235893 | `Mathoverflow235893.mathoverflow_235893` |
+| [#1866](https://qedmarket.com/problems/1866) Erdős Problem 995 | `Erdos995.erdos_995` |
+| [#1867](https://qedmarket.com/problems/1867) Erdős Problem 996 | `Erdos996.erdos_996` |
+| [#1868](https://qedmarket.com/problems/1868) Ben Green's Open Problem 77 | `Green77.green_77` |
+| [#1975](https://qedmarket.com/problems/1975) Fuglede's conjecture in dimensions 1 and 2 (variant dim_2) | `Fuglede.FugledeConjecture.variants.dim_2` |
+
+</details>
+
+### Reported by Prove2Me
+
+These three reports still need exact Lean porting and verification.
+
+| Problem | Formal target |
+|---|---|
+| [#1838](https://qedmarket.com/problems/1838) KdV with a cosine coefficient | `OpenProblems.QEDE108.claim` |
+| [#1839](https://qedmarket.com/problems/1839) Liouville theorem for Lane–Emden with a shifted nonlinearity | `OpenProblems.QEDE109.claim` |
+| [#1996](https://qedmarket.com/problems/1996) Burgers with degenerate critical dissipation | `OpenProblems.QEDE013.claim` |
+
 ## Scouted leads
 
 | Problem | Current assessment |
 |---|---|
 | [#344](https://qedmarket.com/problems/344) OEIS A248123, [#1118](https://qedmarket.com/problems/1118) OEIS A179537 conjecture 2 | Left to Solve reports matching identifiers. Statement, dependency, and license reviews are pending. [A248123 PR](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/3530) · [A179537 PR](https://github.com/lefttosolve2/open-math-agents/pull/9208) |
-| [#1164](https://qedmarket.com/problems/1164) Erdős 143(ii) | Left to Solve reports a refutation. Check the witness against the exact summability statement. [Reported proof](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/4915) |
-| [#1996](https://qedmarket.com/problems/1996) Burgers with degenerate critical dissipation | Prove2Me reports a disproof. Exact negative port pending. |
 | [#402](https://qedmarket.com/problems/402) Ryser’s conjecture, [#1676](https://qedmarket.com/problems/1676) Erdős 859 | Leads awaiting exact statement and source comparison. |
 | [#1768](https://qedmarket.com/problems/1768) Erdős 114 | Large upstream Lean project on a newer toolchain. Port deferred pending scope and reuse review. |
 | [#1717](https://qedmarket.com/problems/1717), [#1718](https://qedmarket.com/problems/1718) Serre multiplicity | Relevant paper. Exact matching Lean proof unconfirmed. The prime-quotient variant also needs a specialization. [OpenAI paper](https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf) |
