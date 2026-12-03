@@ -49,3 +49,19 @@ roots = ["Kakeya.Bridge", "Kakeya.Proof"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
+
+[[lean_lib]]
+name = "BrennanOAI"
+srcDir = "Brennan"
+roots = ["OAI.Analysis.IntegralMeans.Spectrum"]
+globs = ["OAI.Analysis.IntegralMeans.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Brennan"
+roots = ["Brennan.Statement", "Brennan.Quadratic", "Brennan.Proof"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
