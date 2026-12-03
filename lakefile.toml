@@ -65,3 +65,16 @@ roots = ["Brennan.Statement", "Brennan.Quadratic", "Brennan.Proof"]
 
 [lean_lib.leanOptions]
 autoImplicit = false
+
+[[lean_lib]]
+name = "CooksonOAI"
+srcDir = "CooksonHills"
+roots = ["OAI.NumberTheory.PiExponent.Main"]
+globs = ["OAI.NumberTheory.PiExponent.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "CooksonHills"
+roots = ["CooksonHills.Bridge", "CooksonHills.Proof"]
