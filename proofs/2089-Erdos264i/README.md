@@ -1,0 +1,5 @@
+# Erdős 264(i), Qedmarket #2089
+
+The proof constructs a bounded nonzero integer perturbation of `2^n` for which the associated reciprocal series has a rational sum, establishing the target `¬ IsIrrationalitySequence (2 ^ ·)`. It is adapted from [Left to Solve’s proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos264.erdos_264.parts.i.lean), credited to rleshner, [PR 777](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/777). The source is Git blob `7e39b8369a042eb6e16c498726fc64582e942764`, retrieved 2026-12-03. The underlying result is due to Vjekoslav Kovač and Terence Tao, [*On several irrationality problems for Ahmes series*](https://arxiv.org/abs/2406.17593). Left to Solve licenses Lean files under Apache-2.0; the license is included. Market definitions are adapted from the Formal Conjectures Authors’ Apache-2.0 source.
+
+Lean 4.34.0-rc2 and Mathlib `85e3a25e006c35636f0e53b0e9296caca2685bc0` passed exact statement comparison and independent Lean, Nanoda, and Eink0rn replays. The only axioms are `propext`, `Classical.choice`, and `Quot.sound`.

@@ -1,0 +1,23 @@
+name = "port_132"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+
+[[lean_lib]]
+name = "Kourovka135c"
+globs = ["Kourovka135c", "Kourovka135c.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["FormalConjectures.Kourovka.Kourovka1_35c"]
+
+[[lean_lib]]
+name = "Proof"
+roots = ["Kourovka135cProof"]

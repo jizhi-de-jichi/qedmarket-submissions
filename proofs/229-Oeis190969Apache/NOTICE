@@ -1,0 +1,19 @@
+OEIS A190969 first supercongruence
+
+Zhi-Wei Sun proposed the conjecture. Mira Leung's independent Lean proof is
+copyright 2026 The Formal Conjectures Authors and Mira Leung. Its project
+manifest and its Lean source files specify Apache-2.0. See LICENSE.
+
+Pinned proof project:
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/oeis-190969-conjecture-1
+Formal Conjectures proof record:
+https://github.com/google-deepmind/formal-conjectures/pull/8868
+
+This port removes declarations disabling a Mathlib instance absent from the
+older pinned version. The theorem preserves the pinned challenge's statement.
+Build with Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.
+
+The full archival challenge source retains the Formal Conjectures Authors'
+Apache-2.0 header. The catalogue separately attributes its problem statement
+to the Formal Conjectures Authors and cites CC-BY-4.0. Relevant notices are
+retained in LICENSES/.

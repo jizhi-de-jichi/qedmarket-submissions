@@ -11,8 +11,8 @@ Live snapshot checked 2026-12-03T18:17:53.754618+00:00. This covers 3,984 deadli
 |---|---:|---:|
 | verified local | 80 | 160 |
 | exact local checks pending | 2 | 4 |
-| formal source candidate | 50 | 95 |
-| reported candidate | 38 | 77 |
+| formal source candidate | 49 | 93 |
+| reported candidate | 39 | 79 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 73 | 147 |
 | no evidence found | 1728 | 3459 |

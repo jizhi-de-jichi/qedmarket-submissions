@@ -1,0 +1,20 @@
+Green’s Open Problem 84, modular ultraflat variant
+
+Copyright 2026 Mira Leung and The Formal Conjectures Authors.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY 4.0. See LICENSES/CC-BY-4.0.txt and the contributor list.
+
+Mira Leung’s proof and the proof project are recorded in Palomar entry
+PALOMAR-2026-12-03-000058, version 1.
+https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000058&version=1
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/green-84-ultraflat-mod
+
+The port imports the pinned additive character from FormalConjectures
+support, updates the Real import location, and renames the entry module
+from Solution.lean to Green84Proof.lean.
+
+The exact challenge file and its statement dependency come from
+theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/GreensOpenProblems/Green84.lean

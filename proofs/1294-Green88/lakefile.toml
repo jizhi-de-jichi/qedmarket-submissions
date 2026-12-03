@@ -1,0 +1,26 @@
+name = "port_1294"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+
+[[lean_lib]]
+name = "Green88"
+globs = ["Green88", "Green88.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = [
+    "FormalConjectures.GreensOpenProblems.Green88",
+    "FormalConjectures.Arxiv.arXiv_1609_08688.sIncreasingrTuples",
+]
+
+[[lean_lib]]
+name = "Proof"
+roots = ["Green88Proof"]

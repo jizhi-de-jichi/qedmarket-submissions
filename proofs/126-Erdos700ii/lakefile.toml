@@ -1,0 +1,8 @@
+name = "erdos700_port"
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+[[lean_lib]]
+name = "Erdos700"
+roots = ["Erdos700.Proof"]

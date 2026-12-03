@@ -1,0 +1,17 @@
+Erdős Problem 790, near-linear lower bound
+
+Copyright 2026 Mira Leung for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statement
+and its accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY 4.0. See LICENSES/CC-BY-4.0.txt and the contributor list.
+
+Mira Leung’s proof uses dyadic binning and a forbidden-distance
+reduction. Its endpoint is the near-linear lower bound for l(n).
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/erdos-790
+
+The local port renames the proof entry module to Erdos790ApacheProof.lean.
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos790.lean

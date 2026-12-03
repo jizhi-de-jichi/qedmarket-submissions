@@ -1,0 +1,24 @@
+Krenn–Gu equation system and corollaries
+
+Copyright 2026 Rishi Rajasekaran for the upstream all-orders proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statements,
+definitions and corollary proofs.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY 4.0. See LICENSES/CC-BY-4.0.txt and the contributor list.
+
+All-orders proof by Rishi Rajasekaran, recorded and independently verified
+in Palomar registry entry PALOMAR-2026-11-27-000065, version 1.
+https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000065&version=1
+https://github.com/rrajasek95/krenn-conjecture/tree/56f495ae11cf4729e6173477cb25afff7342c8cf/formal/all-orders
+
+Solution.lean was renamed to KrennGuProof.lean. Selected lemmas in KrennGu
+use the pinned Mathlib names for complex arithmetic, Finsupp and polynomial
+coefficients. The twelve corollaries are taken from the Formal Conjectures
+file, with the original statement tags omitted and the shared all-orders
+proof imported from KrennGuProof.lean.
+https://github.com/google-deepmind/formal-conjectures/blob/e6f51ce4c157dc72a24e740eb27ebe49e6f658cd/FormalConjectures/Paper/MonochromaticQuantumGraph.lean
+
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/Paper/MonochromaticQuantumGraph.lean

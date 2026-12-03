@@ -1,0 +1,2 @@
+import LennonPittelProof
+#print axioms LennonPittel.lennon_pittel_conjecture

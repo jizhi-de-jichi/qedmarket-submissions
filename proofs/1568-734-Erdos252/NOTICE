@@ -1,0 +1,22 @@
+Erdős Problem 252, irrationality of divisor-function series
+
+Copyright 2026 Mira Leung for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statements
+and their accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned Erdős 252 challenge statement and its accompanying
+text are licensed under CC BY 4.0. The challenge imports the pinned
+Schinzel statement, whose accompanying Wikipedia-derived material is
+licensed under CC BY-SA 4.0. See LICENSES and the contributor list.
+https://en.wikipedia.org/wiki/Schinzel%27s_hypothesis_H
+
+Mira Leung’s proof uses factorial-tail expansions and CRT progressions.
+The original source and metadata are pinned at
+ca03d51ec0af68b8ceda4194cdbc1da38684d73a.
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/erdos-252
+
+The local port renames Solution.lean to Erdos252Proof.lean.
+The exact challenge file and its statement dependency come from
+theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos252.lean

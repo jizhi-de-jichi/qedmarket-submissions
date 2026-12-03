@@ -1,0 +1,5 @@
+# Erdős 1101(ii), Qedmarket #1163
+
+The proof constructs a good sequence with subexponential growth as defined in the market statement. It is adapted from [Left to Solve’s proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos1101.erdos_1101.parts.ii.lean), credited to MrSeizy, [PR 13437](https://github.com/lefttosolve2/open-math-agents/pull/13437). The source is Git blob `0f01c19a396758a3fdbae0f4103b12c832ff9f11`, retrieved 2026-12-03. It credits the prime-pool argument recorded in the [Erdős Problems discussion](https://www.erdosproblems.com/forum/thread/1101). The port qualifies `Nat.Coprime` to avoid a name ambiguity and makes one helper public for Lean’s module system. Left to Solve licenses Lean files under Apache-2.0; the license is included. Market definitions are adapted from the Formal Conjectures Authors’ Apache-2.0 source.
+
+Lean 4.34.0-rc2 and Mathlib `85e3a25e006c35636f0e53b0e9296caca2685bc0` passed exact statement comparison and independent Lean, Nanoda, and Eink0rn replays. The only axioms are `propext`, `Classical.choice`, and `Quot.sound`.

@@ -1,0 +1,22 @@
+Erdős Problem 654, the one-third bound and its general-position variant
+
+Erdős posed both questions. The formalized source is the Solved Conjectures
+team's MIT-licensed Lean project, curated by Cinna Davis and GPT-6.2 Astra.
+The project credits the WadeDavis research session with Codex for its extension
+to arbitrary collinearities. The upstream copyright and license are retained.
+
+Pinned source and proof record:
+https://github.com/1337isnot1337/solved-conjectures/tree/6c60e9c24f24989d73080a6a7ca15f3d82edcd9a/results/erdos-general-position-pinned-distances
+https://github.com/1337isnot1337/solved-conjectures/blob/6c60e9c24f24989d73080a6a7ca15f3d82edcd9a/lean/Conjectures/ErdosPinnedDistanceTheorem.lean
+
+The port uses Lean v4.34.0-rc2 and Mathlib 85e3a25. It adapts the source to the
+older Mathlib measure signatures, elaboration, and finite-vector reductions.
+StatementBridge.lean relates the two encodings of distances and cocircularity.
+Erdos654Proof.lean applies the upstream pin bound to the exact two statements.
+
+The archived challenge Lean file retains the Formal Conjectures Authors'
+Apache-2.0 notice. The catalogue separately attributes its problem statements
+to the Formal Conjectures Authors under CC-BY-4.0. See LICENSES/.
+
+Pinned challenge:
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos654.lean

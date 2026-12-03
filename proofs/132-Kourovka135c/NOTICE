@@ -1,0 +1,21 @@
+Kourovka Notebook Problem 1.35(c)
+
+Copyright 2026 Yohann Bearzi for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statement
+and its accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY 4.0. See LICENSES/CC-BY-4.0.txt and the contributor list.
+
+Yohann Bearzi’s proof is recorded in Palomar entry
+PALOMAR-2026-11-29-000108, version 1. It constructs a witness using
+the commutator subgroup of compactly supported piecewise-linear
+order automorphisms of the real line with slopes that are powers of two.
+https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000108&version=1
+https://github.com/yohann-bearzi/kourovka-1-35c-lean/tree/5f0a040e54e9768ba8f5fde6950f47b085667dc4
+
+The local port uses the pinned theorem and predicate namespace
+Kourovka.Kourovka1_35c and renames Solution.lean to Kourovka135cProof.lean.
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/Kourovka/Kourovka1_35c.lean

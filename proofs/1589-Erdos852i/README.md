@@ -1,0 +1,5 @@
+# Erdős 852(i), Qedmarket #1589
+
+The proof establishes the specified logarithmic-power lower bound for arbitrarily long runs of distinct consecutive prime gaps at all sufficiently large scales. It is adapted from [Left to Solve’s proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos852.erdos_852.parts.i.lean), credited to Genbox, [PR 3829](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/3829). The source is Git blob `6a0eb7bf697759e549270d3e3d2138a5ed975d63`, retrieved 2026-12-03. It credits the [Erdős Problems discussion](https://www.erdosproblems.com/forum/thread/852) for its argument. Left to Solve licenses Lean files under Apache-2.0; the license is included. Market definitions are adapted from the Formal Conjectures Authors’ Apache-2.0 source.
+
+Lean 4.34.0-rc2 and Mathlib `85e3a25e006c35636f0e53b0e9296caca2685bc0` passed exact statement comparison and independent Lean, Nanoda, and Eink0rn replays. The only axioms are `propext`, `Classical.choice`, and `Quot.sound`.

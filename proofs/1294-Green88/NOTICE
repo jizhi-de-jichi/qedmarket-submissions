@@ -1,0 +1,23 @@
+Ben Green’s Open Problem 88
+
+Copyright 2026 Mira Leung for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statement
+and its accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY 4.0. See LICENSES/CC-BY-4.0.txt and the contributor list.
+
+W. T. Gowers and J. Long introduced the comparison relation used in the
+formal statement. The arXiv preprint links to CC BY 4.0.
+https://arxiv.org/abs/1609.08688
+https://creativecommons.org/licenses/by/4.0/
+
+Mira Leung’s proof and metadata are pinned at
+ca03d51ec0af68b8ceda4194cdbc1da38684d73a.
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/green-88
+
+The local port adapts the pairwise comparison namespace and renames the
+proof entry module. The exact challenge and its supporting module come
+from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/GreensOpenProblems/Green88.lean

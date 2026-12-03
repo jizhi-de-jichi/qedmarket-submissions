@@ -1,0 +1,22 @@
+OEIS A248123 existence conjecture
+
+Copyright 2026 Mira Leung for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statement
+and its accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY-SA 4.0. See LICENSES/CC-BY-SA-4.0.txt and the contributor list.
+
+The OEIS entry records the sequence and conjecture.
+https://oeis.org/A248123
+
+Mira Leung’s proof uses Kummer carries, the Chinese remainder theorem
+and a Dirichlet L-series lower bound. The upstream source and metadata
+are pinned at ca03d51ec0af68b8ceda4194cdbc1da38684d73a.
+https://github.com/miraleung/formal-conjectures-proofs/tree/ca03d51ec0af68b8ceda4194cdbc1da38684d73a/oeis-248123
+
+The local port uses the pinned Finset.prod_le_prod name and renames
+Solution.lean to Oeis248123Proof.lean.
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/OEIS/A248123.lean

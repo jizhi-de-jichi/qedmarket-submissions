@@ -1,0 +1,21 @@
+OEIS A179524, Zhi-Wei Sun’s third congruence conjecture
+
+Copyright 2026 Mira Leung for the upstream formal proof.
+Copyright 2026 The Formal Conjectures Authors for the Lean statement
+and its accompanying text.
+
+Proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and its accompanying text are
+licensed under CC BY-SA 4.0. See LICENSES/CC-BY-SA-4.0.txt and the contributor list.
+
+Zhi-Wei Sun recorded the congruence under OEIS A179524.
+https://oeis.org/A179524
+
+Mira Leung’s proof is recorded in Palomar entry
+PALOMAR-2026-12-03-000040, version 1.
+https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000040&version=1
+https://github.com/miraleung/formal-conjectures-proofs/tree/e9d5fe02a609187db84fd7e2d27c0199b09d4fd0/oeis-179524-conjecture3
+
+The local port renames Solution.lean to Oeis179524Conjecture3Proof.lean.
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/OEIS/A179524.lean

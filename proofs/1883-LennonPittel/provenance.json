@@ -1,0 +1,21 @@
+{
+  "problem": 1883,
+  "theorem": "LennonPittel.lennon_pittel_conjecture",
+  "solution_module": "LennonPittelProof",
+  "challenge_module": "FormalConjectures.Paper.LennonPittelStableMatchings",
+  "lean": "v4.34.0-rc2",
+  "mathlib_commit": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "open_problems_commit": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+  "open_problems_support_commit": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+  "proof_author": "Bo Cowgill",
+  "proof_commit": "cf950d0596591bba912b1568aa394f99986f8191",
+  "proof_source": "https://github.com/bocowgill/lennon-pittel/tree/cf950d0596591bba912b1568aa394f99986f8191",
+  "proof_registry_record": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-07-000001-v3.json",
+  "proof_license": "Apache-2.0",
+  "challenge_statement_license": "CC-BY-4.0",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
