@@ -1,0 +1,12 @@
+Erdos111.erdos_111
+
+Original Lean proof by Plasma AI, with Jacob Parish as registry author. See LICENSE for the Apache-2.0 terms.
+https://github.com/plasma-ai/erdos-111/tree/de72caf0e388c729697b6813f4ea90bfe1617c7b
+
+The pinned uncountably chromatic graph result follows from the source theorem by bounding ordinary finite subgraph bipartization by induced-subgraph bipartization. The upstream provenance records the contributions of GPT-6 Astra and Claude Opus 5.5.
+
+The local challenge preserves the pinned Formal Conjectures attribution and
+Apache-2.0 source header. The catalogue attribution and terms are in LICENSES/.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/ErdosProblems/Erdos111.lean
+
+Build using Lean v4.34.0-rc2 and Mathlib 85e3a25e006c35636f0e53b0e9296caca2685bc0.
