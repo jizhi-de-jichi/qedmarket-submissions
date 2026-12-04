@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T21:32:20.121691+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T22:32:41.444519+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -11,8 +11,8 @@ Live snapshot checked 2026-12-04T21:32:20.121691+00:00. This covers 3,984 deadli
 |---|---:|---:|
 | verified local | 135 | 271 |
 | exact local checks pending | 2 | 4 |
-| formal source candidate | 41 | 77 |
-| reported candidate | 54 | 109 |
+| formal source candidate | 42 | 79 |
+| reported candidate | 53 | 107 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 193 | 386 |
 | no evidence found | 1546 | 3095 |
