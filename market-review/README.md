@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T04:25:51.471355+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T05:26:10.048207+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -9,10 +9,10 @@ Live snapshot checked 2026-12-04T04:25:51.471355+00:00. This covers 3,984 deadli
 
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
-| verified local | 128 | 257 |
+| verified local | 129 | 259 |
 | exact local checks pending | 3 | 6 |
 | formal source candidate | 31 | 57 |
-| reported candidate | 53 | 107 |
+| reported candidate | 52 | 105 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 154 | 308 |
 | no evidence found | 1602 | 3207 |
@@ -148,6 +148,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#1867](https://qedmarket.com/problems/1867) Erdős Problem 996 | refutation | 2 |
 | [#1869](https://qedmarket.com/problems/1869) Green's Open Problem 85 | refutation | 2 |
 | [#1883](https://qedmarket.com/problems/1883) Lennon–Pittel conjecture on random stable matchings | proof | 2 |
+| [#1898](https://qedmarket.com/problems/1898) Some conjectures about ranks of elliptic curves over ℚ (exists_rank_ge_thirtytwo) | proof | 2 |
 | [#1904](https://qedmarket.com/problems/1904) Kakeya problem | proof | 3 |
 | [#1975](https://qedmarket.com/problems/1975) Fuglede's conjecture in dimensions 1 and 2 (variant dim_2) | refutation | 2 |
 | [#2027](https://qedmarket.com/problems/2027) The Balister–Győri–Schelp conjecture | proof | 2 |

@@ -1,0 +1,326 @@
+/-
+Modified for the Lean v4.34.0-rc2 port on 2026-12-04.
+Import the affine-formula lemmas backported from Stoll’s Mathlib pin.
+-/
+module
+
+public import Mathlib
+import EllipticCurves.Mathlib.AffinePointCompat
+public import EllipticCurves.VariableChange
+public import EllipticCurves.WeakMordellWeil
+
+@[expose] public section
+
+/-!
+# The Mordell-Weil Theorem
+
+The goal of this file is the **Mordell-Weil Theorem**: the group `E(K)` of `K`-rational
+points of an elliptic curve `E` over a number field `K` is finitely generated. It comes in
+three versions:
+
+* `fg_point`: for `E` given by an equation `y² = x³ + a₂x² + a₄x + a₆` (that is, with
+  `a₁ = a₃ = 0`) over the fraction field `K` of a Dedekind domain, where `K` has admissible
+  absolute values satisfying the Northcott property and the needed class-group and unit-group
+  finiteness statements are taken as hypotheses;
+* `fg_point_of_variableChange`: for an arbitrary `E` over such a `K` with `2` invertible,
+  by completing the square and transferring along the isomorphism of point groups from
+  `EllipticCurves.VariableChange`;
+* `fg_point_of_numberField`: for an arbitrary `E` over a number field, where all hypotheses
+  are theorems.
+
+The proof is by descent (`AddCommGroup.fg_of_descent'`, in Mathlib): the Weak Mordell-Weil
+Theorem of `EllipticCurves.WeakMordellWeil` provides the finiteness of `E(K)/2E(K)`,
+and the naïve height `h(P) = logHeight (x(P))` provides the required height function. The
+main technical step on the way, and the bulk of this file, is the *approximate parallelogram
+law* `∃ C, ∀ P Q : E(K), |h(P+Q) + h(P-Q) - 2*h(P) - 2*h(Q)| ≤ C`
+(`approx_parallelogram_law`), proved via the addition-and-multiplication map on
+`x`-coordinates and the bounds on heights of images under tuples of homogeneous polynomials.
+Together with the Northcott property it also yields the
+finiteness of sets of points of bounded naïve height (`finite_naiveHeight_le`) and of the
+torsion subgroup of `E(K)` (`finite_torsion`).
+-/
+
+/-
+We work with affine points; this seems to be quite a bit less painful
+than using projective points.
+-/
+
+namespace WeierstrassCurve.Affine
+
+variable {R : Type*} [CommRing R] {W' : Affine R}
+
+/-!
+### `sym2x` and the addition-and-multiplication map
+
+We show that the following diagram commutes.
+
+```
+  Sym² W ∋ {P, Q} ↦ {P+Q, P-Q} ∈ Sym² W
+     ↓ sym2x                        ↓ sym2x
+     ℙ²       - addSubMap -→        ℙ²
+```
+
+Here `W` is an arbitrary Weierstrass curve; the formulas are expressed in terms of the
+`b`-invariants `b₂, b₄, b₆, b₈`.
+-/
+
+open MvPolynomial Nat
+
+variable {F : Type*} [Field F] {W : Affine F}
+
+/-- `sym2x` in terms of the projective `xRep` coordinates. Mathlib provides only the
+per-constructor `@[simp]` lemmas and does not `@[expose]` `sym2x`, so this general unfolding is
+stated here (a Mathlib-upstreaming candidate). -/
+lemma Point.sym2x_eq (P Q : W.Point) :
+    P.sym2x Q = ![P.xRep 0 * Q.xRep 0, P.xRep 0 * Q.xRep 1 + P.xRep 1 * Q.xRep 0,
+      P.xRep 1 * Q.xRep 1] := by
+  match P, Q with
+  | 0, 0 => simp [Point.xRep_zero]
+  | 0, .some x y h => simp [Point.xRep_zero, Point.xRep_some]
+  | .some x y h, 0 => simp [Point.xRep_zero, Point.xRep_some]
+  | .some x y h, .some x' y' h' => simp [Point.xRep_some]
+
+private lemma Point.sym2x_P_P_eq_addSubMap (P : W.Point) :
+    sym2x P P = fun i ↦ (addSubMap W i).eval <| P.sym2x 0 := by
+  match P with
+  | 0 =>
+    simp only [sym2x_zero_zero, succ_eq_add_one, reduceAdd, addSubMap, Fin.isValue]
+    ext i : 1
+    fin_cases i <;> simp
+  | some .. =>
+    simp only [sym2x_some_some, succ_eq_add_one, reduceAdd, sym2x_some_zero, addSubMap, Fin.isValue]
+    ext i : 1
+    fin_cases i <;> simp [pow_two, two_mul]
+
+section Decidable
+
+variable [DecidableEq F]
+
+private lemma Point.sym2x_P_add_P_zero (P : W.Point) :
+    ∃ t : F, t ≠ 0 ∧ t • sym2x (P + P) 0 = fun i ↦ (addSubMap W i).eval <| P.sym2x P := by
+  match P with
+  | 0 =>
+    refine ⟨1, one_ne_zero, ?_⟩
+    rw [add_zero, sym2x_zero_zero, one_smul, addSubMap]
+    ext i : 1
+    fin_cases i <;> simp
+  | some x y h =>
+    have Heq := (W.equation_iff x y).mp h.1
+    have Hrs : (fun i ↦ (addSubMap W i).eval <| (some x y h).sym2x (some x y h)) =
+          ![x ^ 4 - W.b₄ * x ^ 2 - 2 * W.b₆ * x - W.b₈,
+            4 * x ^ 3 + W.b₂ * x ^ 2 + 2 * W.b₄ * x + W.b₆, 0] := by
+      ext i : 1
+      fin_cases i <;> simp [addSubMap] <;> ring
+    rw [Hrs]
+    by_cases! H : y = W.negY x y
+    · have H' := (den_duplication_eq_zero_iff h.1).mpr H
+      rw [H', add_self_of_Y_eq H, sym2x_zero_zero]
+      refine ⟨_, den_duplication_ne_zero_or_num_duplication_ne_zero h |>.neg_resolve_left H', ?_⟩
+      simp
+    · have H' := (den_duplication_eq_zero_iff h.1).not.mpr H
+      refine ⟨_, H', ?_⟩
+      simp [Point.sym2x_eq, Point.xRep_add_self_of_Y_ne h H, mul_div_cancel₀ _ H']
+
+/-- `sym2x (P + Q) (P - Q)` is equal, up to scaling by a nonzero constant, to `addSubMap W`
+applied to `sym2x P Q`. -/
+lemma Point.sym2x_add_sub_eq_addSubMap_sym2x (P Q : W.Point) :
+    ∃ t : F, t ≠ 0 ∧ t • sym2x (P + Q) (P - Q) = fun i ↦ (addSubMap W i).eval <| sym2x P Q := by
+  rcases eq_or_ne P Q with rfl | hPQ
+  · simpa using P.sym2x_P_add_P_zero
+  rcases eq_or_ne Q (-P) with rfl | hPQ'
+  · simpa [sym2x_neg_right, Point.sym2x_comm 0] using P.sym2x_P_add_P_zero
+  match P, Q with
+  | P, 0 =>  exact ⟨1, one_ne_zero, by simpa using P.sym2x_P_P_eq_addSubMap⟩
+  | 0, Q =>
+    refine ⟨1, one_ne_zero, ?_⟩
+    simpa [sym2x_neg_right, sym2x_comm _ Q] using Q.sym2x_P_P_eq_addSubMap
+  | some xP yP hP, some xQ yQ hQ =>
+    have hxPQ : xP ≠ xQ := fun Heq ↦ by grind only [X_eq_iff.mp Heq]
+    have Hrs : (fun i ↦ (addSubMap W i).eval <| (some xP yP hP).sym2x (some xQ yQ hQ)) =
+        ![(xP * xQ) ^ 2 - W.b₄ * (xP * xQ) - W.b₆ * (xP + xQ) - W.b₈,
+          2 * (xP + xQ) * (xP * xQ) + W.b₂ * (xP * xQ) + W.b₄ * (xP + xQ) + W.b₆,
+          (xP - xQ) ^ 2] := by
+      ext i : 1
+      fin_cases i <;> simp [addSubMap]
+      ring
+    have : xP - xQ ≠ 0 := sub_ne_zero_of_ne hxPQ
+    refine ⟨(xP - xQ) ^ 2, pow_ne_zero 2 this, ?_⟩
+    -- The following relations are needed for the `grobner` calls below.
+    have HeqP := (W.equation_iff xP yP).mp hP.1
+    have HeqQ := (W.equation_iff xQ yQ).mp hQ.1
+    rw [Hrs, Point.sym2x_eq, Point.xRep_add_of_X_ne hP hQ hxPQ, Point.xRep_sub_of_X_ne hP hQ hxPQ,
+      b₂, b₄, b₆, b₈]
+    ext i : 1
+    fin_cases i <;> simp [field] <;> grobner
+
+end Decidable
+
+/-!
+### The naïve height
+-/
+
+section AAV
+
+open Height
+
+variable [AdmissibleAbsValues F]
+
+/-- The naïve logarithmic height of an affine point on `W`. -/
+noncomputable def Point.naiveHeight (P : W.Point) : ℝ :=
+  logHeight P.xRep
+
+lemma Point.naiveHeight_eq_logHeight (P : W.Point) : P.naiveHeight = logHeight P.xRep :=
+  rfl
+
+lemma Point.naiveHeight_eq_logHeight₁ {P : W.Point} :
+    P.naiveHeight = logHeight₁ (P.xRep 0) := by
+  match P with
+  | 0 => simp [naiveHeight, xRep]
+  | some .. => simpa [naiveHeight] using (logHeight₁_eq_logHeight _).symm
+
+variable (W)
+
+lemma abs_logHeight_sym2x_sub_le :
+    ∃ C, ∀ P Q : W.Point, |logHeight (P.sym2x Q) - (P.naiveHeight + Q.naiveHeight)| ≤ C := by
+  obtain ⟨C, hC⟩ := abs_logHeight_sym2_sub_le F
+  refine ⟨C, fun P Q ↦ ?_⟩
+  rw [P.naiveHeight_eq_logHeight, Q.naiveHeight_eq_logHeight, Point.sym2x_eq]
+  have H₁ := logHeight_fun_mul_eq P.xRep_ne_zero Q.xRep_ne_zero
+  have H (v : Fin 2 → F) : ![v 0, v 1] = v := by ext i : 1; fin_cases i <;> simp
+  have h₀ (P : W.Point) : ![P.xRep 0, P.xRep 1] ≠ 0 := H P.xRep ▸ P.xRep_ne_zero
+  specialize hC (h₀ P) (h₀ Q)
+  rw [H P.xRep, H Q.xRep] at *
+  grind only [= abs.eq_1, = max_def]
+
+variable [W.toAffine.IsElliptic]
+
+/-- The "approximate parallelogram law" for the naïve height on an elliptic curve. -/
+theorem approx_parallelogram_law [DecidableEq F] :
+    ∃ C, ∀ (P Q : W.Point),
+      |(P + Q).naiveHeight + (P - Q).naiveHeight - 2 * (P.naiveHeight + Q.naiveHeight)| ≤ C := by
+  obtain ⟨C₁, hC₁⟩ := abs_logHeight_sym2x_sub_le W
+  obtain ⟨C₂, hC₂⟩ := abs_logHeight_addSubMap_sub_two_mul_logHeight_le W
+  refine ⟨3 * C₁ + C₂, fun P Q ↦ ?_⟩
+  obtain ⟨t, ht₀, ht⟩ := Point.sym2x_add_sub_eq_addSubMap_sym2x P Q
+  replace ht := congrArg logHeight ht
+  rw [Height.logHeight_smul_eq_logHeight _ ht₀] at ht
+  have hPQ := hC₁ P Q
+  have haddsub := hC₁ (P + Q) (P - Q)
+  have hC := ht ▸ hC₂ (P.sym2x Q)
+  -- speed up `grind` below by reducing to the essentials
+  generalize (P + Q).naiveHeight + (P - Q).naiveHeight = A at haddsub ⊢
+  generalize logHeight ((P + Q).sym2x (P - Q)) = B at hC haddsub
+  generalize logHeight (P.sym2x Q) = B' at hPQ hC
+  generalize P.naiveHeight + Q.naiveHeight = A' at hPQ ⊢
+  grind only [= abs.eq_1, = max_def]
+
+end AAV
+
+section Northcott
+
+open Height
+
+variable [AdmissibleAbsValues F]
+
+instance [Northcott (logHeight₁ (K := F))] : Northcott (Point.naiveHeight (F := F) (W := W)) := by
+  eta_expand
+  simp only [Point.naiveHeight_eq_logHeight₁]
+  rw [← Function.comp_def]
+  have : Filter.TendstoCofinite fun P : W.Point ↦ P.xRep 0 :=
+    (Filter.tendstoCofinite_iff_finite_preimage_singleton _).mpr finite_preimage_xRep0
+  exact Northcott.comp_of_finite_fibers ..
+
+variable [Northcott (logHeight₁ (K := F))]
+
+variable (W) in
+/-- The set of `K`-points on `W` with naïve height bounded by `B` is finite.
+This is an important ingredient for the *Mordell-Weil Theorem*. -/
+lemma finite_naiveHeight_le (B : ℝ) : {P : W.Point | P.naiveHeight ≤ B}.Finite :=
+  Northcott.finite_le B
+
+variable [DecidableEq F] [W.toAffine.IsElliptic]
+
+/-- The torsion subgroup of the group of `K`-rational point on an elliptic curve over a
+number field `K` is finite. -/
+theorem finite_torsion : Finite (AddCommGroup.torsion W.Point) := by
+  obtain ⟨C, hC⟩ := approx_parallelogram_law W
+  exact AddCommGroup.finite_torsion_of_descent' hC
+
+/-- **The Mordell-Weil Theorem**, general version: `E(K)` is finitely generated, for an
+elliptic curve `E` given by an equation `y² = f(x)` with a monic cubic `f` (`a₁ = a₃ = 0`)
+over a field `K` such that
+* `K` has admissible absolute values satisfying the Northcott property (so heights work);
+* `K` is the fraction field of a Dedekind domain `R`; and
+* for each irreducible factor `p` of `f`, the integral closure of `R` in `K[X]/(p)` has
+  finite class group and finitely generated unit group.
+
+For `K` a number field all of these hold; see `fg_point_of_numberField`.
+
+Note that the per-factor hypotheses cannot be replaced by the corresponding hypotheses on `R`
+itself: by a theorem of Claborn, refined by Leedham-Green and by Clark
+(*Elliptic Dedekind domains revisited*, Enseign. Math. 55 (2009)), **every** abelian group is
+the class group of the integral closure of a PID in a separable *quadratic* field extension,
+so `Finite (ClassGroup R)` gives no control over the class groups of the factors. (Whether
+adding `Group.FG Rˣ` rescues the implication appears to be unknown; all known proofs of the
+per-factor statements require `K` to be a global field.) -/
+theorem fg_point (R : Type*) [CommRing R] [IsDedekindDomain R] [Algebra R F]
+    [IsFractionRing R F] [W.IsCharNeTwoNF]
+    [(p : W.f.Factors) → Finite (ClassGroup (W.ringOfIntegersFactor R p))]
+    [(p : W.f.Factors) → Group.FG (W.ringOfIntegersFactor R p)ˣ] :
+    AddGroup.FG W.Point := by
+  have H₂ (P : W.Point) : 0 ≤ P.naiveHeight := by
+    rw [Point.naiveHeight_eq_logHeight P]
+    positivity
+  obtain ⟨C, hC⟩ := approx_parallelogram_law W
+  exact AddCommGroup.fg_of_descent' (W.finite_index_range_nsmulAddMonoidHom_two R) H₂ hC
+
+/-- **The Mordell-Weil Theorem** for an arbitrary Weierstrass curve: `E(K)` is finitely
+generated, given an admissible change of variables `C` bringing `E` into the normal form
+`y² = cubic` (i.e., `a₁ = a₃ = 0`), together with the finiteness hypotheses of `fg_point`
+for the model `C • E`. The result is transferred along the isomorphism of point groups
+`Point.equivVariableChange`.
+
+Such a `C` exists whenever `2` is invertible in `K`
+(`WeierstrassCurve.exists_variableChange_isCharNeTwoNF`, completing the square). -/
+theorem fg_point_of_variableChange (R : Type*) [CommRing R] [IsDedekindDomain R] [Algebra R F]
+    [IsFractionRing R F] (C : VariableChange F) [(C • W).IsCharNeTwoNF]
+    [(p : (C • W).toAffine.f.Factors) →
+      Finite (ClassGroup ((C • W).toAffine.ringOfIntegersFactor R p))]
+    [(p : (C • W).toAffine.f.Factors) →
+      Group.FG ((C • W).toAffine.ringOfIntegersFactor R p)ˣ] :
+    AddGroup.FG W.Point := by
+  have := fg_point (W := (C • W).toAffine) R
+  exact AddGroup.fg_of_surjective (f := (Point.equivVariableChange W C).toAddMonoidHom)
+    (Point.equivVariableChange W C).surjective
+
+end Northcott
+
+section NumberField
+
+open NumberField
+
+variable {F : Type*} [Field F] [NumberField F] [DecidableEq F] {W : Affine F}
+  [W.toAffine.IsElliptic]
+
+/-- **The Mordell-Weil Theorem**: the group `E(K)` of `K`-rational points of an elliptic
+curve `E` over a number field `K` is finitely generated.
+
+The square on the left-hand side is completed by an admissible change of variables (possible
+since `K` has characteristic `0`), and the finiteness hypotheses of `fg_point` for the
+resulting model are the class number theorem and Dirichlet's unit theorem. -/
+theorem fg_point_of_numberField : AddGroup.FG W.Point := by
+  have := invertibleOfNonzero (two_ne_zero (α := F))
+  obtain ⟨C, hC⟩ := exists_variableChange_isCharNeTwoNF (W := W)
+  have (p : (C • W).toAffine.f.Factors) :
+      Finite (ClassGroup ((C • W).toAffine.ringOfIntegersFactor (𝓞 F) p)) :=
+    NumberField.finite_classGroup_integralClosure F (AdjoinRoot (p : Polynomial F))
+  have (p : (C • W).toAffine.f.Factors) :
+      Group.FG ((C • W).toAffine.ringOfIntegersFactor (𝓞 F) p)ˣ :=
+    NumberField.fg_units_integralClosure F (AdjoinRoot (p : Polynomial F))
+  exact fg_point_of_variableChange (𝓞 F) C
+
+end NumberField
+
+end WeierstrassCurve.Affine
+
+end

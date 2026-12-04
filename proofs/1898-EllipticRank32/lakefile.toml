@@ -1,0 +1,36 @@
+name = "port_1898_elliptic_rank32"
+defaultTargets = ["Rank32"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+
+[[lean_lib]]
+name = "ECCompute"
+globs = ["ECCompute.+"]
+
+[lean_lib.leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[lean_lib]]
+name = "EllipticCurves"
+globs = ["EllipticCurves.+"]
+
+[lean_lib.leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Rank32"
+roots = ["CurveArithmetic", "PinnedDefs", "LiteralCertificate", "Proof"]
+
+[[lean_lib]]
+name = "ExactChallenge"
+roots = ["Challenge"]

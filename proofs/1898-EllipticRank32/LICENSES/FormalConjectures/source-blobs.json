@@ -1,0 +1,10 @@
+{
+  "LICENSE": {
+    "path": "LICENSES/Apache-2.0.txt",
+    "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  "AUTHORS": {
+    "path": "LICENSES/formal-conjectures-AUTHORS",
+    "git_blob": "9cc91357c770c2d860a256df5f0337e0ea29bb1c"
+  }
+}

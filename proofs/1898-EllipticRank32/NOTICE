@@ -1,0 +1,13 @@
+# Attribution
+
+Noam Elkies, Zev Klagsbrun and Samuel Li found the curve and its 32 rational points. This port uses curve 6782 from the ICARM Elliptic Curve Rank Leaderboard and acknowledges ICARM and NSF Grant DMS 2425401. [Curve 6782](https://elliptic-rank.icarm.cloud/curve/6782)
+
+The descent-character method is due to J. E. Cremona. Bhavik Mehta’s ECCompute formalizes the certificate checker and proves the rank consequence. The imported source files preserve their original GPL version 3 copyright headers and license. [Cremona’s paper](https://johncremona.github.io/papers/filter.pdf) · [ECCompute source](https://github.com/b-mehta/EllipticCurveRank/tree/9cb92e9a7ddf28666d89cb221a89fb35de75b4d3)
+
+Michael Stoll’s formalization of Mordell–Weil supplies finite generation of the full rational point group. The imported files preserve their original notices and Apache 2.0 license. [Mordell–Weil source](https://github.com/MichaelStollBayreuth/EllipticCurves/tree/b74a2a2d3f70bd107aa10940a2a1aa0fd824e686)
+
+The exact challenge and the copied curve definitions are by the Formal Conjectures Authors and carry their original Apache 2.0 headers. [Pinned challenge](https://github.com/theproofnetwork/open-problems/blob/70106dca090caede45d8753e4d14261b0efa149a/FormalConjectures/Wikipedia/EllipticCurveRank.lean)
+
+The local affine-point API compatibility file uses ten lemmas from Mathlib’s `Affine/Formula.lean` and `Affine/Point.lean` at `778840c77a22ec9d51011232facaad2895d52f95`. It retains David Kurniadi Angdinata’s original file notice and the original Apache license text. `MordellWeil.lean` imports this compatibility file, and the rank deduction and reduction-homomorphism modules use the corresponding pinned API names. [Mathlib affine source](https://github.com/leanprover-community/mathlib4/tree/778840c77a22ec9d51011232facaad2895d52f95/Mathlib/AlgebraicGeometry/EllipticCurve/Affine)
+
+The combined standalone proof package is distributed under GPL-3.0-only. The original Apache 2.0 files retain their notices and license terms. The source inventory records each upstream blob and the dated change notices.

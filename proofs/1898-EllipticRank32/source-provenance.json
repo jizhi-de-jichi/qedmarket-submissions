@@ -1,0 +1,335 @@
+{
+  "scope": "Source closure for the pinned rank-32 theorem and its exact challenge",
+  "pins": {
+    "lean": "v4.34.0-rc2",
+    "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+    "open_problems_support": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+    "open_problems": "860a535dad62fcdaca841e3b8f33547f078b70ea"
+  },
+  "curve_math_data": {
+    "url": "https://elliptic-rank.icarm.cloud/curve/6782",
+    "authors": [
+      "Noam Elkies",
+      "Zev Klagsbrun",
+      "Samuel Li"
+    ],
+    "public_record_sha256": "921f0f781abb2c7004970a799a1f4d6a51e29b16d459395ba192fc2ea40075aa"
+  },
+  "files": {
+    "CurveArithmetic.lean": {
+      "sha256": "25ddaebe1ecb876ee5d29b0d164654d2c34ac07ee79cd87a38253caf199a0f2b",
+      "origin": "Local source",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Kernel.lean": {
+      "sha256": "d49fc2f9871658f9d8eeda2cf85f7a45ec0f43280b861166e804e8f105206455",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "a87a64a718febe58f4f79a90b2a3298352d35528",
+      "upstream_sha256": "d49fc2f9871658f9d8eeda2cf85f7a45ec0f43280b861166e804e8f105206455",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/Fold.lean": {
+      "sha256": "e58fb0efb5c9385d154bc77e351065fdcbab1e6d1d43df3b535abd332afde160",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "5e1e08b052e1dfb35119e5b52017a9dafa37689b",
+      "upstream_sha256": "e58fb0efb5c9385d154bc77e351065fdcbab1e6d1d43df3b535abd332afde160",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForLean.lean": {
+      "sha256": "1018e5648b8cbabd5bac5aaa44d3ae20a6804e473efbe4fa49b49c525df27ee1",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "010ed8eda977b37d3875b805916c191a15fd9b0f",
+      "upstream_sha256": "1018e5648b8cbabd5bac5aaa44d3ae20a6804e473efbe4fa49b49c525df27ee1",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/F2Invert.lean": {
+      "sha256": "972679ec69a7f9b4c26bbab280a4225e4fd7f014180e3fd5122a628479546e2f",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "f14bf9e0a565b89ef8c2a47ca682fa94b8e7bf44",
+      "upstream_sha256": "972679ec69a7f9b4c26bbab280a4225e4fd7f014180e3fd5122a628479546e2f",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForMathlib/WeierstrassCurve.lean": {
+      "sha256": "3f32fe19a30b9ce8895c636116f2469d9ec0546f014c4ef6f9a0d9aa1d19323e",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "3dd2c5ffbbd9d95f21eb6b89248ba41ad80c6d82",
+      "upstream_sha256": "3f32fe19a30b9ce8895c636116f2469d9ec0546f014c4ef6f9a0d9aa1d19323e",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Model.lean": {
+      "sha256": "0a85777a091dc74c82d68e88d8656ad316cf6e4b6d19cc8165b0d477ac608ada",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "743d9632260e02ca160c538826d1a22c5263df4f",
+      "upstream_sha256": "0a85777a091dc74c82d68e88d8656ad316cf6e4b6d19cc8165b0d477ac608ada",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Descent/Character.lean": {
+      "sha256": "11b8a465b91b005a02051ed4522200d6a42fdac4304b72e0b5c9e170373111bd",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "1a0874ec4a6dbcea222b1baeecd9583d15063f7c",
+      "upstream_sha256": "11b8a465b91b005a02051ed4522200d6a42fdac4304b72e0b5c9e170373111bd",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Certificate.lean": {
+      "sha256": "0e5bae42e0e9a58553081ef74a9c34b42da117bb499307a507bc05cd97106743",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "39e77d166408450b3b836ed034cf8038d29aa65d",
+      "upstream_sha256": "0e5bae42e0e9a58553081ef74a9c34b42da117bb499307a507bc05cd97106743",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForMathlib/ModuleTorsionQuotient.lean": {
+      "sha256": "da4e6a32301e4dbc82d7df6f6019c7e18be8a43ba83af44d4d16c171e8fb594e",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "19d57376c7eb23defbda8c0399e927c22c24e25a",
+      "upstream_sha256": "da4e6a32301e4dbc82d7df6f6019c7e18be8a43ba83af44d4d16c171e8fb594e",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/RankDeduction.lean": {
+      "sha256": "d19d5c2d8b3f3a1d6e9c6fc53e1347cfae26bd332b71bbd325bea5537654590b",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "d96136d47b09fa52423473270fd99cd13f04453e",
+      "upstream_sha256": "5a5536167b4998ecaa6bde9c1f9ee9729d2b44900ba884d614a3833e34bcca51",
+      "license": "GPL-3.0-only",
+      "local_change": "Supply the finite ZMod instance under the older scalar-restriction API.",
+      "verified_source_sha256": "169211c6d1bac400663978072c4b26af5a001e2b474ab4c40abbcd71a066e6b3",
+      "publication_notice_bytes": 132
+    },
+    "ECCompute/Soundness/RootMod.lean": {
+      "sha256": "bcc3e6080afb445c413a3f1df6d6a22ba813c239b46a757b61839599ff7fe31d",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "2493739f56e8b63077bd678851218e938b844384",
+      "upstream_sha256": "bcc3e6080afb445c413a3f1df6d6a22ba813c239b46a757b61839599ff7fe31d",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/Labels.lean": {
+      "sha256": "afda555908f5b0f45b9919b58d6612a8b7661366c2554be2a190cad4d5d6e71c",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "168a073089beb2ea3588e7280211293fb2d2cc87",
+      "upstream_sha256": "afda555908f5b0f45b9919b58d6612a8b7661366c2554be2a190cad4d5d6e71c",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/Points.lean": {
+      "sha256": "dafd04baf6d14bafb110beff1e213913d2e068f50146b3ed6858977b1233717a",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "75c3aa69a5220315af51f54068e32fb5d6aae990",
+      "upstream_sha256": "dafd04baf6d14bafb110beff1e213913d2e068f50146b3ed6858977b1233717a",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/Primes.lean": {
+      "sha256": "60cfba1523c76781a811730d8816ad87cd34ea2710b186b62f23c97eb6bc8f4a",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "f72484fb300b8b8ae841676eff57d50f3b10f855",
+      "upstream_sha256": "60cfba1523c76781a811730d8816ad87cd34ea2710b186b62f23c97eb6bc8f4a",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/LambdaCompute.lean": {
+      "sha256": "79db2acebc02ab6d39d888961d3e6b6652cb1ac6616a71caa8b81e6135957405",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "5b4bd95c9c1d4d933696e7e5723bc22074cb91fc",
+      "upstream_sha256": "79db2acebc02ab6d39d888961d3e6b6652cb1ac6616a71caa8b81e6135957405",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/DescentMatrix.lean": {
+      "sha256": "f3553e2c5ef6592cb1b574e93f646bbd236bbb91d3dbfc5a087197f549beb05a",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "ecc3703bc8fef48bc594e7ec11ed9e9b15542405",
+      "upstream_sha256": "f3553e2c5ef6592cb1b574e93f646bbd236bbb91d3dbfc5a087197f549beb05a",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForMathlib/TwoTorsion.lean": {
+      "sha256": "b59f82584528606d04648b22d7975b03b92e7b586abea157b5fe928df8cba8f2",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "6d70eb24e43457a6fd5302647d2ac21a62df4b70",
+      "upstream_sha256": "b59f82584528606d04648b22d7975b03b92e7b586abea157b5fe928df8cba8f2",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Soundness/Torsion.lean": {
+      "sha256": "f017e8c6dad3af4f0f6571dce28364833227a5ea6a4f7e7ac458efc0a97754ea",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "a69b2567f460b57d9b9a56086ac3444f525c5887",
+      "upstream_sha256": "f017e8c6dad3af4f0f6571dce28364833227a5ea6a4f7e7ac458efc0a97754ea",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForMathlib/RatDenom.lean": {
+      "sha256": "74df632714591e50b1a054bc981d56d5c12a49cf1dccd5dea72a9ff1bffb4652",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "2855b22c20058325a399e03785000b43f792d86c",
+      "upstream_sha256": "74df632714591e50b1a054bc981d56d5c12a49cf1dccd5dea72a9ff1bffb4652",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Descent/PointArith.lean": {
+      "sha256": "a4345b111d34eda0e1150f83f0e899de07e62f8790efcb41de9a8cf65aa65ed1",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "aafb1c3e4293108cc7e33f0ff715bd5a171e7bc8",
+      "upstream_sha256": "a4345b111d34eda0e1150f83f0e899de07e62f8790efcb41de9a8cf65aa65ed1",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Descent/ReductionMap.lean": {
+      "sha256": "e009a3b650c9c02aa5e742d7ee314ececf8e63483431c73a87e14e0c5960c277",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "8fdbb0f7a2164e2f6f3cab4fc92c56559c4ded15",
+      "upstream_sha256": "e009a3b650c9c02aa5e742d7ee314ececf8e63483431c73a87e14e0c5960c277",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Descent/ReductionHom.lean": {
+      "sha256": "ea5b8487fab74cedb40fb6dbe519e5b282b7a8a927656d043d2e87ea18212c3a",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "eb0e6926ee3759f22186e9fd67e2fb25f161b413",
+      "upstream_sha256": "1ca9dc757fb16685d9f740e95260823274052dfd0d93e4a419917d06b5669e8d",
+      "license": "GPL-3.0-only",
+      "local_change": "Use the pinned natural and integer p-adic valuation lemmas.",
+      "verified_source_sha256": "f1288b0c5dfb20555a826fac10a48b33f30eac7d270a54ae29913003b1ced3a0",
+      "publication_notice_bytes": 120
+    },
+    "ECCompute/Theory/Descent/FiniteCharacter.lean": {
+      "sha256": "290b6b7343b1e2d84890b2f3e790b30ccb2edb0b13e9ef4297932bfdab7b8232",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "633db59206e313f3d60856e91d98007bf257bbbc",
+      "upstream_sha256": "290b6b7343b1e2d84890b2f3e790b30ccb2edb0b13e9ef4297932bfdab7b8232",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/Theory/Descent/Additivity.lean": {
+      "sha256": "d2b2be31c8710186b5eebf64913683e642d5059de6025168938f69e75384a498",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "051209584a615859abb5bb968995939d075fffcf",
+      "upstream_sha256": "d2b2be31c8710186b5eebf64913683e642d5059de6025168938f69e75384a498",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/ForMathlib/VariableChangePoint.lean": {
+      "sha256": "5301b45e4744b65403e3511b798b97b34b285a94a72fd0667211df36fed285e2",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "0693a691988a25a70b88ac42d9e850a069731b83",
+      "upstream_sha256": "5301b45e4744b65403e3511b798b97b34b285a94a72fd0667211df36fed285e2",
+      "license": "GPL-3.0-only"
+    },
+    "ECCompute/MainTheorem.lean": {
+      "sha256": "1c8a0459b52896dc38458c7141a8bd850b372a369caabaf44a21cd058d99503e",
+      "repository": "https://github.com/b-mehta/EllipticCurveRank",
+      "commit": "9cb92e9a7ddf28666d89cb221a89fb35de75b4d3",
+      "upstream_blob": "95667827c5b56cb6f1b207e6eaa1162bf679fc03",
+      "upstream_sha256": "1c8a0459b52896dc38458c7141a8bd850b372a369caabaf44a21cd058d99503e",
+      "license": "GPL-3.0-only"
+    },
+    "EllipticCurves/VariableChange.lean": {
+      "sha256": "4b1479eee467815d7e633bc86ccb9e280c075e13bc8f6faac49de5ccf21b5e9f",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "ec1d323f93161aebe689b76c20ca271de56e15c5",
+      "upstream_sha256": "4b1479eee467815d7e633bc86ccb9e280c075e13bc8f6faac49de5ccf21b5e9f",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/Mathlib/Basic.lean": {
+      "sha256": "31bf64920aee3cbc44e3c2d16a0a0f1090f49a38041ffcf26373f57b5e6c7fa1",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "c16a7f9b26243760ea94c5bf1a6d7aeb28d769b6",
+      "upstream_sha256": "31bf64920aee3cbc44e3c2d16a0a0f1090f49a38041ffcf26373f57b5e6c7fa1",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/Mathlib/FractionalIdeal.lean": {
+      "sha256": "caa99dde1435d739c65406a3ed2581046b071ebb6fe54ba57bacdc933d0c5378",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "5568f3ba7519f835ce998a2309bf0e38f2e8b14d",
+      "upstream_sha256": "caa99dde1435d739c65406a3ed2581046b071ebb6fe54ba57bacdc933d0c5378",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/Mathlib/SIntegers.lean": {
+      "sha256": "f38efd5d48cad0179df0ff11a5cf19a5961618789d52295032d82621ab8c9f48",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "05d2554dd3d0e4823a204c78a5cd260e72681a93",
+      "upstream_sha256": "f38efd5d48cad0179df0ff11a5cf19a5961618789d52295032d82621ab8c9f48",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/Mathlib/SelmerGroup.lean": {
+      "sha256": "19c2b375a5dc04d16c77fb67770efda82abe76b6ea7e499000ac5acbef09d760",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "f623789be7635838d0b3be39638062eb54b73333",
+      "upstream_sha256": "19c2b375a5dc04d16c77fb67770efda82abe76b6ea7e499000ac5acbef09d760",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/WeakMordellWeil.lean": {
+      "sha256": "4e424b5581263e16cbe3b49363cadc90dd8d6a8c726c042a3abd8c4501b9013d",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "805bfb2be0a6fcaf608528c40b307636b25777f1",
+      "upstream_sha256": "4e424b5581263e16cbe3b49363cadc90dd8d6a8c726c042a3abd8c4501b9013d",
+      "license": "Apache-2.0"
+    },
+    "EllipticCurves/Mathlib/AffinePointCompat.lean": {
+      "sha256": "cef284651e6bf3d264338a8a12d90b32a65a5545b70b2836def61c2eb5f664f1",
+      "origin": "Selected Mathlib affine lemmas",
+      "license": "Apache-2.0",
+      "evidence": "LICENSES/Mathlib/source-blobs.json"
+    },
+    "EllipticCurves/MordellWeil.lean": {
+      "sha256": "4a652fe0d279693d5139a64e4d36ce3c501cc7ffe23ef53d79598714bff3ec57",
+      "repository": "https://github.com/MichaelStollBayreuth/EllipticCurves",
+      "commit": "b74a2a2d3f70bd107aa10940a2a1aa0fd824e686",
+      "upstream_blob": "de07b0b07f78eb3b85626757b1e50339de2c8bed",
+      "upstream_sha256": "aa5038b3956e1d35b84fb584e12fd735f83f4fce4d38dc0b4ec38b86a4636d9a",
+      "license": "Apache-2.0",
+      "local_change": "Import the affine-formula lemmas backported from Stoll’s Mathlib pin.",
+      "verified_source_sha256": "3be6461aaf9c1f131e1b91428dd9841ae5bc3caa71fa8f0129dc6f112b6dcb48",
+      "publication_notice_bytes": 132
+    },
+    "PinnedDefs.lean": {
+      "sha256": "dfdd7c33d2376e236f90c313524d0aecbf7fc200782bf6ed85f884a014b94c24",
+      "origin": "Pinned Formal Conjectures definitions",
+      "git_blob": "77bbc2d9da97d46f94408fb61169871c28ed37a8",
+      "license": "Apache-2.0"
+    },
+    "LiteralCertificate.lean": {
+      "sha256": "317cf03bf50e04daeab2015cb636847fa05a0deeebc7f30904eb38d7002cce1d",
+      "origin": "Local source",
+      "license": "GPL-3.0-only"
+    },
+    "Proof.lean": {
+      "sha256": "f62a7bb755d0ad690c96d4f5a2d920d2b8d2d0f3eacbe5207864e3bf9a7246a1",
+      "origin": "Local source",
+      "license": "GPL-3.0-only"
+    },
+    "Challenge.lean": {
+      "sha256": "e4067ad88d650009426593f6f0f9ec5e4f5ca4604e57694fef36fc6962d02345",
+      "origin": "Exact original pinned challenge",
+      "git_blob": "77bbc2d9da97d46f94408fb61169871c28ed37a8",
+      "license": "Apache-2.0"
+    }
+  },
+  "notices": {
+    "LICENSES/ECCompute/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "LICENSES/FormalConjectures/AUTHORS": "7971aa0401e4d6f92a6e4bccc8531bc06dddfbd9ca39c002037858c7c31c2e3f",
+    "LICENSES/FormalConjectures/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSES/FormalConjectures/source-blobs.json": "a0356ce04da0baa6d4486e3fe73f7f1d02e200f7ae67e738fb20ab3d6b1b6bf7",
+    "LICENSES/Mathlib/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "LICENSES/Mathlib/source-blobs.json": "15367f906dd353c18a3450fcb549e6d634daabd9b61564d1bb5d0b79233ecd01",
+    "LICENSES/Stoll/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}

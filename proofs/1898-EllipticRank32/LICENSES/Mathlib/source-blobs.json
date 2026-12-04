@@ -1,0 +1,9 @@
+{
+  "commit": "778840c77a22ec9d51011232facaad2895d52f95",
+  "blobs": {
+    "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean": "2f10d185c70019fd37c82da3d09eb906e12ac9bb",
+    "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean": "af125d582861ec6cfcceb0cc2ef3cdee50ea35e9",
+    "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Formula.lean": "df3700d3004913f1fb912dbfe416f5257edcad24",
+    "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Basic.lean": "8d41a9c9b8bc2d0858621d2183e518803d35f11b"
+  }
+}
