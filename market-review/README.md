@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T07:26:51.171570+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T08:27:13.226591+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -9,13 +9,13 @@ Live snapshot checked 2026-12-04T07:26:51.171570+00:00. This covers 3,984 deadli
 
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
-| verified local | 129 | 259 |
+| verified local | 130 | 261 |
 | exact local checks pending | 3 | 6 |
-| formal source candidate | 32 | 59 |
-| reported candidate | 53 | 107 |
+| formal source candidate | 33 | 61 |
+| reported candidate | 52 | 105 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 168 | 336 |
-| no evidence found | 1586 | 3175 |
+| no evidence found | 1585 | 3173 |
 
 The upstream Formal Conjectures sweep located 1,561 of 1,593 mapped declarations in the pinned research checkout. The report also joins Left to Solve, Prove2Me, Palomar, Conjectures.io and the local verification index.
 
@@ -144,6 +144,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#1816](https://qedmarket.com/problems/1816) Mathoverflow 235893 | refutation | 2 |
 | [#1838](https://qedmarket.com/problems/1838) QED-E108: KdV with a cosine coefficient | refutation | 2 |
 | [#1858](https://qedmarket.com/problems/1858) Erdős Problem 1132 (ii) | proof | 2 |
+| [#1862](https://qedmarket.com/problems/1862) Erdős Problem 352 | proof | 2 |
 | [#1866](https://qedmarket.com/problems/1866) Erdős Problem 995 | refutation | 3 |
 | [#1867](https://qedmarket.com/problems/1867) Erdős Problem 996 | refutation | 2 |
 | [#1869](https://qedmarket.com/problems/1869) Green's Open Problem 85 | refutation | 2 |

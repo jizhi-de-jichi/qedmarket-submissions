@@ -89,6 +89,7 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#1613](https://qedmarket.com/problems/1613) Open Quantum Problem 23: SIC-POVMs (hasSICPOVM_68) | [Standalone port](proofs/1312-SICOzolsRankOne/) | [Māris Ozols · Apache-2.0 SIC proof and twelve pinned targets](https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd) | — |
 | [#1701](https://qedmarket.com/problems/1701) Open Quantum Problem 23: SIC-POVMs (hasSICPOVM_71) | [Standalone port](proofs/1312-SICOzolsRankOne/) | [Māris Ozols · Apache-2.0 SIC proof and twelve pinned targets](https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd) | — |
 | [#1898](https://qedmarket.com/problems/1898) Some conjectures about ranks of elliptic curves over ℚ (exists_rank_ge_thirtytwo) | [Standalone port](proofs/1898-EllipticRank32/) | [Elkies, Klagsbrun and Li · standalone GPL-3.0-only package](https://elliptic-rank.icarm.cloud/curve/6782) | — |
+| [#1862](https://qedmarket.com/problems/1862) Erdős Problem 352 | [Standalone port](proofs/1862-Erdos352Qin/) | [Ziyang Qin · Apache-2.0 signed-area proof](https://github.com/humanfia/math/tree/439eca295b9a8da3349bdc804287835b93d629f2/erdos/erdos_352) | — |
 
 ## Locally verified ports awaiting reuse clearance
 
