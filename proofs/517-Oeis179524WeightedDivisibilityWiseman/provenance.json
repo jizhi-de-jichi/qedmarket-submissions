@@ -1,0 +1,70 @@
+{
+  "problems": {
+    "517": "OeisA179524.conjecture4"
+  },
+  "direction": "proof",
+  "solution_module": "Solution",
+  "challenge_module": "FormalConjectures.OEIS.A179524",
+  "lean": "v4.34.0-rc2",
+  "mathlib_commit": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "open_problems_commit": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+  "open_problems_support_commit": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+  "proof_author": "Chris Wiseman",
+  "proof_commit": "4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572",
+  "proof_source": "https://github.com/wiseguy325/formal-conjectures/tree/4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572/oeis_179524_conj4",
+  "proof_license": "Apache-2.0",
+  "proof_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "proof_license_source": "https://github.com/wiseguy325/formal-conjectures/blob/4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572/oeis_179524_conj4/LICENSE",
+  "challenge_statement_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/OEIS/A179524.lean",
+  "challenge_git_blobs": {
+    "FormalConjectures/OEIS/A179524.lean": "b5074735fb24fc4990fe29dc24fab299462e7dc5"
+  },
+  "challenge_statement_license": "CC-BY-SA-4.0",
+  "publication_statement_file": "FormalConjectures/OEIS/A179524.lean",
+  "publication_statement_license": "CC-BY-SA-4.0",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "proof_export_bytes": 77285403,
+  "proof_export_sha256": "6b84ca00e56178ead20c33075a299b32e82f7592c4267d50e5dd40777c2ae485",
+  "challenge_export_bytes": 5536219,
+  "challenge_export_sha256": "1009761c28b6dadf85963bdeba738d7a9fb618060d9bbbc85fc4e6eaa7c4cf39",
+  "source_snapshot_sha256": "1114f7065b07d775f2964e7f9fe2e6ff5e7aa424c6acc3ba6b0bcbfb494acd21",
+  "source_files_sha256": {
+    "Oeis179524Conj4/WZParts.lean": "a618952d02338b34c5a2c0b5b892f16061afa4e3a82575e28a845c1e0511583b",
+    "Oeis179524Conj4/GosperPoly.lean": "3430b46df122d1b06b357e6c4eb8c11e7e37cb3752db34e97f197a409de9c62f",
+    "Oeis179524Conj4/LeadingCoeff.lean": "f010322d07596ebcc6fb4206125353ac85a0f25b2404f93730bca10b5f2c68fd",
+    "Oeis179524Conj4/LimitBridge.lean": "c965f643bc820406fc4199a31bda263fcc77af409bad1f9b5a43c6bf2c3ea5ce",
+    "Oeis179524Conj4/Main.lean": "7628458138ec1f3d759d49115783e23747c82d5ca7fc17aafd52a7796906ecd4",
+    "Oeis179524Conj4.lean": "ce69304b712c47f63cb4df9e3b4816c3b7576fd090b6b8c4ce1b03832fa0497f",
+    "Solution.lean": "6dab7a58de96d511d957543139b73491a8e5b2d2e63d7a33aa5f236fcd3b3ece",
+    "FormalConjectures/OEIS/A179524.lean": "f84521fc3f4cdc997736aa8ef7c5984f07cd0040067c03a52b3c2571cb24a121",
+    "CheckAxioms.lean": "1d00908d6bfdaf1176e3f3bbe664a0e0c0cb3b30bd6a93add5bbee45bbaf855d"
+  },
+  "upstream_lean_blob_ids": {
+    "Oeis179524Conj4/WZParts.lean": "f89fd05004ac7e91edfac9fe8f773fbdcdcadca6",
+    "Oeis179524Conj4/GosperPoly.lean": "9aa179ced1856474d89447b3cd64edfe63e631de",
+    "Oeis179524Conj4/LeadingCoeff.lean": "05e52feb1f6a0adcb24d583f68e15e3896a89784",
+    "Oeis179524Conj4/LimitBridge.lean": "fd8dee7b92b21b26e88b3c382b20c098a7b5b7bf",
+    "Oeis179524Conj4/Main.lean": "8bcbc443e78bf15112ba00f681d149ff3c0c6161",
+    "Oeis179524Conj4.lean": "6ad1a9b15019bc65a3b689659c59febd85fe6f37",
+    "Solution.lean": "5cc45b5cf3e86a513713c249348f1d1e0ca38e40"
+  },
+  "problem": 517,
+  "theorem": "OeisA179524.conjecture4",
+  "proof_registry_record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000037-v1.json",
+  "upstream_verification": {
+    "challenge_sha256": "97914efbb68976a6b8191e0abdcced98a4dbfe1ef73abd37baf2e5c70edde4bd",
+    "solution_sha256": "6dab7a58de96d511d957543139b73491a8e5b2d2e63d7a33aa5f236fcd3b3ece",
+    "verified_at": "2026-12-04T09:05:06Z",
+    "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47302716633",
+    "evidence_tree_sha256": "1711e13ba14009b7d263c04d77474382dc1831f30bdf450aab420914ccc1345e",
+    "kernels": [
+      "nanoda",
+      "con-ron"
+    ],
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2"
+  }
+}

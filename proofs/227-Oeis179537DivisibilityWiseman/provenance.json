@@ -1,0 +1,58 @@
+{
+  "problem": 227,
+  "theorem": "OeisA179537.conjecture3",
+  "direction": "proof",
+  "solution_module": "Solution",
+  "challenge_module": "FormalConjectures.OEIS.A179537",
+  "lean": "v4.34.0-rc2",
+  "mathlib_commit": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "open_problems_commit": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+  "open_problems_support_commit": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+  "proof_author": "Chris Wiseman",
+  "proof_commit": "4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572",
+  "proof_source": "https://github.com/wiseguy325/formal-conjectures/tree/4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572/oeis_179537_conj3",
+  "proof_registry_record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000039-v1.json",
+  "proof_license": "Apache-2.0",
+  "proof_license_source": "https://github.com/wiseguy325/formal-conjectures/blob/4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572/oeis_179537_conj3/LICENSE",
+  "proof_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "challenge_statement_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/OEIS/A179537.lean",
+  "challenge_statement_license": "CC-BY-SA-4.0",
+  "challenge_git_blob": "ecec8146ceab6c78fb16fdfbad7de751df1d313a",
+  "challenge_file_notice": "Apache-2.0",
+  "publication_statement_file": "FormalConjectures/OEIS/A179537.lean",
+  "publication_statement_license": "CC-BY-SA-4.0",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "challenge_export_bytes": 5536414,
+  "challenge_export_sha256": "13187eb0c2870a514e7940a7258f8e5dc93c842cbb1de5d94577613209c2f584",
+  "proof_export_bytes": 36237692,
+  "proof_export_sha256": "04ca1afae433a61e749c6a8a4b746dede393a74f12f229914d7a45d0da39ba87",
+  "source_snapshot_sha256": "2096df98d5e61f99ba47127bae62a73d2416af0f1fc5eea5059af27c7d6b7036",
+  "source_files_sha256": {
+    "Oeis179537Conj3.lean": "8838d3cb66edb9e63a5af98d9bf4069b944b5020e0df0ffb398cd2a0c205c7a2",
+    "Oeis179537Conj3/Divisibility.lean": "37e976320ebe8ad205738868c41d1b088b36c32f6bad5b494e406af1f448464a",
+    "Solution.lean": "070f8f91cc7c2aaf9dca13ddccfc9e1f3d691ff13a2bdd3a965e2755f57c4fde",
+    "FormalConjectures/OEIS/A179537.lean": "1af2244b48d774cc9f82ee203e8f53ca5325a792af8803fa69fb2d83cbdd5628",
+    "CheckAxioms.lean": "ec018aa00ecf1edc50840429b0a2220e3c6fcdda4b67474be30997632935a1b9"
+  },
+  "upstream_lean_blob_ids": {
+    "Oeis179537Conj3.lean": "1f0b858b507684568715077b80463c23d0e8c4a2",
+    "Oeis179537Conj3/Divisibility.lean": "891975bfad981cb4b3be1ed060364b7e9cc3d89b",
+    "Solution.lean": "e55fcb7fba99cbde2835d4ac3549ae7a8f054b25"
+  },
+  "upstream_verification": {
+    "challenge_sha256": "8a905e204f3abdf672ecb0e2cffbef188da6c04ce2f768085b23ae080e2b6f53",
+    "solution_sha256": "070f8f91cc7c2aaf9dca13ddccfc9e1f3d691ff13a2bdd3a965e2755f57c4fde",
+    "verified_at": "2026-12-04T09:23:05Z",
+    "workflow_url": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47305557457",
+    "evidence_tree_sha256": "3915b04de822d60c831bc032ca8d3147a4df55fc3a195f44ed7ad6cac55962aa",
+    "kernels": [
+      "nanoda",
+      "con-ron"
+    ],
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2"
+  }
+}

@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T09:27:37.166187+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T10:27:58.653296+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -9,13 +9,13 @@ Live snapshot checked 2026-12-04T09:27:37.166187+00:00. This covers 3,984 deadli
 
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
-| verified local | 130 | 261 |
+| verified local | 131 | 263 |
 | exact local checks pending | 3 | 6 |
-| formal source candidate | 36 | 67 |
+| formal source candidate | 40 | 75 |
 | reported candidate | 51 | 103 |
 | literature or formalization gap | 11 | 22 |
-| incomplete or mismatch | 169 | 338 |
-| no evidence found | 1582 | 3167 |
+| incomplete or mismatch | 171 | 342 |
+| no evidence found | 1575 | 3153 |
 
 The upstream Formal Conjectures sweep located 1,561 of 1,593 mapped declarations in the pinned research checkout. The report also joins Left to Solve, Prove2Me, Palomar, Conjectures.io and the local verification index.
 
@@ -30,6 +30,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#128](https://qedmarket.com/problems/128) Erdős Problem 727 (variant k_2) | proof | 2 |
 | [#132](https://qedmarket.com/problems/132) Conjecture 1.35(c) | proof | 2 |
 | [#208](https://qedmarket.com/problems/208) Erdős Problem 338 (variant bounded_by_order) | proof | 2 |
+| [#227](https://qedmarket.com/problems/227) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture3) | proof | 2 |
 | [#229](https://qedmarket.com/problems/229) Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$ (conjecture_1) | proof | 2 |
 | [#250](https://qedmarket.com/problems/250) Tripling until the seed's digits reappear | proof | 2 |
 | [#255](https://qedmarket.com/problems/255) $a(n) = \sum_{k=0}^n \binom{2k}{k}^3$ (conjecture1) | proof | 2 |

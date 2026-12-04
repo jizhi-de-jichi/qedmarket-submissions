@@ -1,0 +1,23 @@
+name = "port_517"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[require]]
+name = "open_problems_support"
+git = "https://github.com/theproofnetwork/open-problems-support"
+rev = "a19a4133bcecbada21abc64a45e30c4fab30dc3d"
+
+[[lean_lib]]
+name = "Oeis179524Conj4"
+globs = ["Oeis179524Conj4", "Oeis179524Conj4.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["FormalConjectures.OEIS.A179524"]
+
+[[lean_lib]]
+name = "Proof"
+roots = ["Solution"]

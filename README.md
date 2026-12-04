@@ -90,6 +90,8 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#1701](https://qedmarket.com/problems/1701) Open Quantum Problem 23: SIC-POVMs (hasSICPOVM_71) | [Standalone port](proofs/1312-SICOzolsRankOne/) | [Māris Ozols · Apache-2.0 SIC proof and twelve pinned targets](https://github.com/marozols/SIC-existence/tree/91e3a438beb8dd4f580fd56195479981f0db49bd) | — |
 | [#1898](https://qedmarket.com/problems/1898) Some conjectures about ranks of elliptic curves over ℚ (exists_rank_ge_thirtytwo) | [Standalone port](proofs/1898-EllipticRank32/) | [Elkies, Klagsbrun and Li · standalone GPL-3.0-only package](https://elliptic-rank.icarm.cloud/curve/6782) | — |
 | [#1862](https://qedmarket.com/problems/1862) Erdős Problem 352 | [Standalone port](proofs/1862-Erdos352Qin/) | [Ziyang Qin · Apache-2.0 signed-area proof](https://github.com/humanfia/math/tree/439eca295b9a8da3349bdc804287835b93d629f2/erdos/erdos_352) | — |
+| [#227](https://qedmarket.com/problems/227) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture3) | [Standalone port](proofs/227-Oeis179537DivisibilityWiseman/) | [Chris Wiseman · Apache-2.0 A179537 divisibility proof](https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000039-v1.json) | — |
+| [#517](https://qedmarket.com/problems/517) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture4) | [Standalone port](proofs/517-Oeis179524WeightedDivisibilityWiseman/) | [Chris Wiseman · Apache-2.0 A179524 divisibility proof](https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000037-v1.json) | — |
 
 ## Locally verified ports awaiting reuse clearance
 
