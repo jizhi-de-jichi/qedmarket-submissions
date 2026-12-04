@@ -1,0 +1,17 @@
+Additive VC dimension of convex sets
+
+Chris Wiseman authored the upstream Lean proof. The project includes
+copyright notices for the Formal Conjectures Authors.
+
+The proof software is licensed under Apache-2.0. See LICENSE.
+The exact pinned challenge statement and text use CC BY 4.0.
+See LICENSES for the license text and contributor list.
+
+The upstream proof was split at its seven original section boundaries
+on December 4, 2026. Local module paths use the WisemanVCDim prefix
+to resolve the pinned VCDim support. Proof bodies are unchanged. The Solution
+module isolates the two checked declarations from the same commit.
+https://github.com/wiseguy325/formal-conjectures/blob/728dbc95d968365071ff97746781e02d4e5a5537/FormalConjecturesForMathlib/Combinatorics/Additive/VCDimConvex.lean
+
+The exact challenge file comes from theproofnetwork/open-problems.
+https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/Other/VCDimConvex.lean

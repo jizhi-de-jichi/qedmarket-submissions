@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T12:28:46.409589+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T13:29:09.812310+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -9,9 +9,9 @@ Live snapshot checked 2026-12-04T12:28:46.409589+00:00. This covers 3,984 deadli
 
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
-| verified local | 133 | 267 |
+| verified local | 135 | 271 |
 | exact local checks pending | 2 | 4 |
-| formal source candidate | 42 | 79 |
+| formal source candidate | 40 | 75 |
 | reported candidate | 52 | 105 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 172 | 344 |
@@ -63,6 +63,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#830](https://qedmarket.com/problems/830) Erdős Problem 944 | proof | 2 |
 | [#839](https://qedmarket.com/problems/839) Ben Green's Open Problem 93 | proof | 2 |
 | [#856](https://qedmarket.com/problems/856) Tao's Optimization Constant 6a / The Union-Closed Sets Conjecture (c6a_lower_bound_improved) | proof | 2 |
+| [#857](https://qedmarket.com/problems/857) VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺² (exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one) | proof | 2 |
 | [#860](https://qedmarket.com/problems/860) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem10_no_solution_d7) | proof | 2 |
 | [#896](https://qedmarket.com/problems/896) Erdős Problem 1068 | refutation | 2 |
 | [#897](https://qedmarket.com/problems/897) Erdős Problem 1145 | refutation | 2 |
@@ -83,6 +84,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#1098](https://qedmarket.com/problems/1098) Erdős Problem 802 | proof | 2 |
 | [#1116](https://qedmarket.com/problems/1116) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture5) | proof | 2 |
 | [#1118](https://qedmarket.com/problems/1118) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture2) | proof | 2 |
+| [#1132](https://qedmarket.com/problems/1132) VCₙ dimension of convex sets in ℝⁿ, ℝⁿ⁺¹, ℝⁿ⁺² (hasAddVCNDimAtMost_n_two_of_convex_rn_add_one) | proof | 2 |
 | [#1136](https://qedmarket.com/problems/1136) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem14_no_solution_d3) | proof | 2 |
 | [#1158](https://qedmarket.com/problems/1158) Erdős Problem 1032 (variant five) | proof | 2 |
 | [#1163](https://qedmarket.com/problems/1163) Erdős Problem 1101 (ii) | proof | 2 |

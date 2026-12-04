@@ -1,0 +1,94 @@
+{
+  "problems": {
+    "857": "VCDimConvex.exists_exponential_bound_hasAddVCNDimAtMost_n_of_convex_rn_add_one",
+    "1132": "VCDimConvex.hasAddVCNDimAtMost_n_two_of_convex_rn_add_one"
+  },
+  "direction": "proof",
+  "solution_module": "Solution",
+  "challenge_module": "FormalConjectures.Other.VCDimConvex",
+  "lean": "v4.34.0-rc2",
+  "mathlib_commit": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+  "open_problems_commit": "860a535dad62fcdaca841e3b8f33547f078b70ea",
+  "open_problems_support_commit": "a19a4133bcecbada21abc64a45e30c4fab30dc3d",
+  "proof_author": "Chris Wiseman",
+  "proof_commit": "728dbc95d968365071ff97746781e02d4e5a5537",
+  "proof_source": "https://github.com/wiseguy325/formal-conjectures/blob/728dbc95d968365071ff97746781e02d4e5a5537/FormalConjecturesForMathlib/Combinatorics/Additive/VCDimConvex.lean",
+  "proof_license": "Apache-2.0",
+  "proof_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "proof_license_source": "https://github.com/wiseguy325/formal-conjectures/blob/728dbc95d968365071ff97746781e02d4e5a5537/LICENSE",
+  "challenge_statement_source": "https://github.com/theproofnetwork/open-problems/blob/860a535dad62fcdaca841e3b8f33547f078b70ea/FormalConjectures/Other/VCDimConvex.lean",
+  "challenge_git_blobs": {
+    "FormalConjectures/Other/VCDimConvex.lean": "64b0b363b9ca61c4df87e01dcd44992db56cd6d3"
+  },
+  "challenge_statement_license": "CC-BY-4.0",
+  "publication_statement_file": "FormalConjectures/Other/VCDimConvex.lean",
+  "publication_statement_license": "CC-BY-4.0",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "proof_export_bytes": 151164373,
+  "proof_export_sha256": "f82c75c804d0aebb11efc35b80ba245d3c58f72e27869544806926b6ff45b48c",
+  "challenge_export_bytes": 24531941,
+  "challenge_export_sha256": "62ab640d41d1f3bae7373acbda45027988690520f9b3cd0ae5e91c8c7a5ce63e",
+  "source_snapshot_sha256": "3b06d8124bfd37f0cac596f27beba221239c4d67abc2c3d577fa5d301cf9b25c",
+  "source_files_sha256": {
+    "WisemanVCDim/Section01.lean": "ed5b1b388d9e3c39bff5b5ed78ee9a43da38ccff7d2b22df8e0a9132f9f30f69",
+    "WisemanVCDim/Section02.lean": "80abd31f8e9a3a3db82973ed73d1aef7d74ed979a4bac29c3153cbcd18956315",
+    "WisemanVCDim/Section03.lean": "8af030593270bfaa4cfcc2e86ec44feefa5baa05b4684f70c4742549180ae263",
+    "WisemanVCDim/Section04.lean": "a6f7859abaf29a3faec6f551af1d6de52fa5decc83522d9e017921c8b78fb124",
+    "WisemanVCDim/Section05.lean": "87cdb92f1c78d2a60d0c363c4956ebd6a860d48648bd9f9c45843cc6e8fa0bf4",
+    "WisemanVCDim/Section06.lean": "4168860093119eaf24f222c94f7bccddb24e39c7f3c687c0e14c00687647a0a2",
+    "WisemanVCDim/Section07.lean": "e92c7f0a323f4ed10f5f5f0d9d6cca210f70efbd131878e4f9ae9172eb7eb65a",
+    "WisemanVCDim.lean": "4ccb53297336bef4219afba028a37773537a3dabe5a97debc650bae961a56770",
+    "Solution.lean": "6d8385f230bb145ef67e04a0299a101a6f2d7c781920e09610e7f64ca8e3ed6b",
+    "FormalConjectures/Other/VCDimConvex.lean": "a787c1b0f1c724ea451ada4aa546c7fc183a6b5a785221edb3a2f58d01d7f9cf",
+    "CheckAxioms.lean": "670a2328adf347bfba0f20ee0bc5c828891d60cb40c8d3384cc7c007989a397f"
+  },
+  "upstream_lean_blob_ids": {},
+  "adapted_source_files_sha256": {
+    "WisemanVCDim/Section01.lean": "ed5b1b388d9e3c39bff5b5ed78ee9a43da38ccff7d2b22df8e0a9132f9f30f69",
+    "WisemanVCDim/Section02.lean": "80abd31f8e9a3a3db82973ed73d1aef7d74ed979a4bac29c3153cbcd18956315",
+    "WisemanVCDim/Section03.lean": "8af030593270bfaa4cfcc2e86ec44feefa5baa05b4684f70c4742549180ae263",
+    "WisemanVCDim/Section04.lean": "a6f7859abaf29a3faec6f551af1d6de52fa5decc83522d9e017921c8b78fb124",
+    "WisemanVCDim/Section05.lean": "87cdb92f1c78d2a60d0c363c4956ebd6a860d48648bd9f9c45843cc6e8fa0bf4",
+    "WisemanVCDim/Section06.lean": "4168860093119eaf24f222c94f7bccddb24e39c7f3c687c0e14c00687647a0a2",
+    "WisemanVCDim/Section07.lean": "e92c7f0a323f4ed10f5f5f0d9d6cca210f70efbd131878e4f9ae9172eb7eb65a",
+    "Solution.lean": "6d8385f230bb145ef67e04a0299a101a6f2d7c781920e09610e7f64ca8e3ed6b",
+    "WisemanVCDim.lean": "4ccb53297336bef4219afba028a37773537a3dabe5a97debc650bae961a56770"
+  },
+  "adapted_sections": {
+    "WisemanVCDim/Section01.lean": {
+      "sha256": "ed5b1b388d9e3c39bff5b5ed78ee9a43da38ccff7d2b22df8e0a9132f9f30f69",
+      "original_line": 66
+    },
+    "WisemanVCDim/Section02.lean": {
+      "sha256": "80abd31f8e9a3a3db82973ed73d1aef7d74ed979a4bac29c3153cbcd18956315",
+      "original_line": 327
+    },
+    "WisemanVCDim/Section03.lean": {
+      "sha256": "8af030593270bfaa4cfcc2e86ec44feefa5baa05b4684f70c4742549180ae263",
+      "original_line": 571
+    },
+    "WisemanVCDim/Section04.lean": {
+      "sha256": "a6f7859abaf29a3faec6f551af1d6de52fa5decc83522d9e017921c8b78fb124",
+      "original_line": 1467
+    },
+    "WisemanVCDim/Section05.lean": {
+      "sha256": "87cdb92f1c78d2a60d0c363c4956ebd6a860d48648bd9f9c45843cc6e8fa0bf4",
+      "original_line": 2291
+    },
+    "WisemanVCDim/Section06.lean": {
+      "sha256": "4168860093119eaf24f222c94f7bccddb24e39c7f3c687c0e14c00687647a0a2",
+      "original_line": 2591
+    },
+    "WisemanVCDim/Section07.lean": {
+      "sha256": "e92c7f0a323f4ed10f5f5f0d9d6cca210f70efbd131878e4f9ae9172eb7eb65a",
+      "original_line": 3052
+    }
+  },
+  "upstream_proof_git_blob": "d1daec11b8994f8e06ed47936172ad1e87928a7a",
+  "upstream_endpoint_git_blob": "bde2c879964815a42bb0a730aa08abbfd234d23c",
+  "canonical_support_git_blob": "e3075476dddcd5892497b2d4f4bd690770493559"
+}
