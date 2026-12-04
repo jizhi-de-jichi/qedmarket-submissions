@@ -92,6 +92,7 @@ Accepted means Qedmarket resolved a deadline YES with a proof. Submitted means a
 | [#1862](https://qedmarket.com/problems/1862) Erdős Problem 352 | [Standalone port](proofs/1862-Erdos352Qin/) | [Ziyang Qin · Apache-2.0 signed-area proof](https://github.com/humanfia/math/tree/439eca295b9a8da3349bdc804287835b93d629f2/erdos/erdos_352) | — |
 | [#227](https://qedmarket.com/problems/227) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture3) | [Standalone port](proofs/227-Oeis179537DivisibilityWiseman/) | [Chris Wiseman · Apache-2.0 A179537 divisibility proof](https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000039-v1.json) | — |
 | [#517](https://qedmarket.com/problems/517) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture4) | [Standalone port](proofs/517-Oeis179524WeightedDivisibilityWiseman/) | [Chris Wiseman · Apache-2.0 A179524 divisibility proof](https://data.palomar-registry.org/entries/PALOMAR-2026-12-04-000037-v1.json) | — |
+| [#1116](https://qedmarket.com/problems/1116) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture5) | [Standalone port](proofs/1116-Oeis179524PrimeCongruenceWiseman/) | [Chris Wiseman · Apache-2.0 A179524 prime congruence](https://github.com/wiseguy325/formal-conjectures/tree/4fa9b7b0003fb1b59ed5737f2bb9f8d4d94cb572/oeis_179524_conj5) | — |
 
 ## Locally verified ports awaiting reuse clearance
 

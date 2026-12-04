@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T10:27:58.653296+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T11:28:22.824446+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -9,13 +9,13 @@ Live snapshot checked 2026-12-04T10:27:58.653296+00:00. This covers 3,984 deadli
 
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
-| verified local | 131 | 263 |
+| verified local | 133 | 267 |
 | exact local checks pending | 3 | 6 |
 | formal source candidate | 40 | 75 |
 | reported candidate | 51 | 103 |
 | literature or formalization gap | 11 | 22 |
 | incomplete or mismatch | 171 | 342 |
-| no evidence found | 1575 | 3153 |
+| no evidence found | 1573 | 3149 |
 
 The upstream Formal Conjectures sweep located 1,561 of 1,593 mapped declarations in the pinned research checkout. The report also joins Left to Solve, Prove2Me, Palomar, Conjectures.io and the local verification index.
 
@@ -40,6 +40,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#464](https://qedmarket.com/problems/464) Fanelli–Moscardelli conjecture on approximate roommates stability | refutation | 2 |
 | [#504](https://qedmarket.com/problems/504) Erdős Problem 1199 | proof | 2 |
 | [#516](https://qedmarket.com/problems/516) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture3) | proof | 2 |
+| [#517](https://qedmarket.com/problems/517) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture4) | proof | 2 |
 | [#518](https://qedmarket.com/problems/518) Difference of digit sums in base 3 and base 2 | proof | 2 |
 | [#580](https://qedmarket.com/problems/580) Erdős Problem 881 | refutation | 2 |
 | [#588](https://qedmarket.com/problems/588) Linear recurrence $a(n) = 5a(n-1) - 8a(n-2)$ with $a(0)=0, a(1)=1$ (conjecture_2) | proof | 2 |
@@ -80,6 +81,7 @@ Start with the exact locally verified rows. A refutation proves the negation of 
 | [#1044](https://qedmarket.com/problems/1044) Rudin's conjecture on squares in arithmetic progressions (rudins_conjecture_unique) | refutation | 2 |
 | [#1093](https://qedmarket.com/problems/1093) Erdős Problem 70 (variant omega_times_two_four) | proof | 2 |
 | [#1098](https://qedmarket.com/problems/1098) Erdős Problem 802 | proof | 2 |
+| [#1116](https://qedmarket.com/problems/1116) Central binomial sum $a(n) = \sum_{k=0}^n (-4)^k \binom{n}{k}^2 \binom{n-k}{k}^2$ (conjecture5) | proof | 2 |
 | [#1118](https://qedmarket.com/problems/1118) Central binomial sum $a(n) = \sum_{k=0}^n \binom{n}{k}^2 \binom{n-k}{k}^2 (-16)^k$ (conjecture2) | proof | 2 |
 | [#1136](https://qedmarket.com/problems/1136) Monochromatic quantum graphs (inherited vertex colorings) (eqSystem14_no_solution_d3) | proof | 2 |
 | [#1158](https://qedmarket.com/problems/1158) Erdős Problem 1032 (variant five) | proof | 2 |
