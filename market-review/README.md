@@ -1,6 +1,6 @@
 # Qedmarket market review
 
-Live snapshot checked 2026-12-04T00:07:58.143894+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
+Live snapshot checked 2026-12-04T01:08:13.662656+00:00. This covers 3,984 deadline markets across 1,992 numbered problems, including 3,964 open or closed-unresolved deadlines. This dated snapshot records evidence for review.
 
 - [Verified live deadlines](verified-live-markets.csv)
 - [Verified targets and possible solved leads](possible-solved-live-markets.csv)
@@ -10,12 +10,12 @@ Live snapshot checked 2026-12-04T00:07:58.143894+00:00. This covers 3,984 deadli
 | Strongest evidence | Problems | Deadlines |
 |---|---:|---:|
 | verified local | 80 | 160 |
-| exact local checks pending | 2 | 4 |
+| exact local checks pending | 1 | 2 |
 | formal source candidate | 75 | 146 |
-| reported candidate | 54 | 109 |
+| reported candidate | 58 | 117 |
 | literature or formalization gap | 11 | 22 |
-| incomplete or mismatch | 133 | 266 |
-| no evidence found | 1627 | 3257 |
+| incomplete or mismatch | 148 | 296 |
+| no evidence found | 1609 | 3221 |
 
 The upstream Formal Conjectures sweep located 1,561 of 1,593 mapped declarations in the pinned research checkout. The report also joins Left to Solve, Prove2Me, Palomar, Conjectures.io and the local verification index.
 
